@@ -515,14 +515,14 @@
                 <!-- Windows Latest Version -->
                 <div id="releases-windows" class="hidden">
                 <div class="max-w-4xl mx-auto mt-16 animate-in delay-1">
-                    <div id="win-v1.0.1" class="latest-card rounded-3xl p-8 md:p-12">
+                    <div id="win-v1.1.0" class="latest-card rounded-3xl p-8 md:p-12">
                         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
                             <div>
                                 <p class="font-mono text-xs text-gray-500 uppercase tracking-wider mb-2">Current Version</p>
-                                <div class="version-hero">1.0.1</div>
+                                <div class="version-hero">1.1.0</div>
                             </div>
                             <div class="flex flex-col items-start md:items-end gap-2">
-                                <span class="font-mono text-sm text-gray-400">2026.03.01</span>
+                                <span class="font-mono text-sm text-gray-400">2026.07.12</span>
                                 <span class="font-mono text-xs text-gray-600">Windows 10+ (64-bit)</span>
                             </div>
                         </div>
@@ -538,12 +538,17 @@
                                     </div>
                                     <div class="release-content">
                                         <ul>
-                                            <li><strong>音訊場景模式</strong> — 新增智慧/一般對話/音樂保護三種場景</li>
-                                            <li><strong>DTW 時間對齊</strong> — 改善字幕時間戳精確度</li>
-                                            <li>依音訊場景自動調整幻聽過濾閾值</li>
-                                            <li>長間隔段落重平衡與橋接段落時間校正</li>
-                                            <li>修正 Whisper JSON 輸出含無效 UTF-8 字元時的解析錯誤</li>
-                                            <li>修正設定回退時缺少 audioScene 欄位導致的錯誤</li>
+                                            <li><strong>支援 Groq 轉錄模型</strong></li>
+                                            <li><strong>批次加入檔案</strong> — 一次選取多個影音檔，各自設定語言與模型後全部排入轉錄佇列</li>
+                                            <li><strong>拖放加入檔案</strong> — 影音檔直接拖進視窗即可加入轉錄，任何頁面皆可拖放</li>
+                                            <li><strong>自動斷句</strong> — 依語言自動控制字幕長度並於字詞邊界切分，可於加入檔案與重新轉錄時開關</li>
+                                            <li><strong>轉錄完成通知</strong> — 單檔完成、失敗與整批排程完成時發送系統通知</li>
+                                            <li><strong>翻譯速度/品質預設</strong> — 「快速／平衡／高品質」一鍵套用翻譯設定，手動微調後顯示為「自訂」</li>
+                                            <li>本地轉錄遇暫時性錯誤時自動重試一次，減少手動重跑</li>
+                                            <li>翻譯請求間隔調整範圍擴大為 0.3–3.0 秒</li>
+                                            <li>排程數量計算更準確，停止排程後重新加入不再誤判達上限</li>
+                                            <li>修正轉錄引擎異常結束時誤顯示「完成」的問題，現在會正確標示為失敗並提示重試</li>
+                                            <li>修正翻譯設定提示詞更新橫幅「略過」按鈕無作用的問題</li>
                                         </ul>
                                     </div>
                                 </div>
@@ -551,7 +556,7 @@
 
                             <!-- GitHub Link -->
                             <div class="mt-8 pt-6 border-t border-violet-500/10">
-                                <a href="https://github.com/cashwu/WhispifyApp/releases/tag/win-1.0.1"
+                                <a href="https://github.com/cashwu/WhispifyApp/releases/tag/win-1.1.0"
                                     target="_blank" rel="noopener noreferrer"
                                     class="github-link inline-flex items-center gap-2 text-sm text-gray-400 hover:text-violet-400 transition-colors">
                                     <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
@@ -1270,6 +1275,36 @@
                 </div>
 
                 <div class="space-y-3">
+                    <!-- v1.0.1 -->
+                    <details class="changelog-entry rounded-xl animate-in delay-2" id="win-v1.0.1">
+                        <summary class="p-5 flex flex-col sm:flex-row sm:items-center gap-3">
+                            <div class="flex items-center gap-3 flex-wrap flex-1 min-w-0">
+                                <span class="version-badge text-xl text-white">v1.0.1</span>
+                                <span class="font-mono text-xs text-gray-500">2026.03.01</span>
+                            </div>
+                            <div class="flex items-center gap-2 flex-wrap shrink-0">
+                                <span class="change-tag tag-new">新功能</span>
+                                <span class="change-tag tag-improved">改進</span>
+                                <span class="change-tag tag-fixed">修復</span>
+                                <svg class="expand-icon w-5 h-5 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </summary>
+                        <div class="px-5 pb-5">
+                            <div class="release-content pt-4 border-t border-violet-500/10">
+                                <ul>
+                                    <li><strong>音訊場景模式</strong> — 新增智慧/一般對話/音樂保護三種場景</li>
+                                    <li><strong>DTW 時間對齊</strong> — 改善字幕時間戳精確度</li>
+                                    <li>依音訊場景自動調整幻聽過濾閾值</li>
+                                    <li>長間隔段落重平衡與橋接段落時間校正</li>
+                                    <li>修正 Whisper JSON 輸出含無效 UTF-8 字元時的解析錯誤</li>
+                                    <li>修正設定回退時缺少 audioScene 欄位導致的錯誤</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </details>
+
                     <!-- v1.0.0 -->
                     <details class="changelog-entry rounded-xl animate-in delay-2" id="win-v1.0.0">
                         <summary class="p-5 flex flex-col sm:flex-row sm:items-center gap-3">
