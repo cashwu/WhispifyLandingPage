@@ -1472,7 +1472,15 @@
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M5 13l4 4L19 7"></path>
                             </svg>
-                            <span class="text-gray-300">Whisper 模型 Tiny ~ Medium</span>
+                            <span class="text-gray-300">Whisper 模型 Tiny ~ Medium、Large V3 Turbo</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-violet-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-300">TEA-ASR 臺灣繁中模型<span class="text-gray-500 text-sm ml-1">(macOS)</span></span>
                         </li>
                         <li class="flex items-start gap-3">
                             <svg class="w-5 h-5 text-violet-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
@@ -1491,12 +1499,12 @@
                             <span class="text-gray-300">基本字幕匯出（SRT）</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <svg class="w-5 h-5 text-gray-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
+                            <svg class="w-5 h-5 text-violet-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
                                 viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M6 18L18 6M6 6l12 12"></path>
+                                    d="M5 13l4 4L19 7"></path>
                             </svg>
-                            <span class="text-gray-500">GPU 加速</span>
+                            <span class="text-gray-300">GPU 加速</span>
                         </li>
                         <li class="flex items-start gap-3">
                             <svg class="w-5 h-5 text-gray-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
@@ -1554,7 +1562,17 @@
                             <p class="text-gray-400 text-sm">解鎖全部功能，專業效率</p>
                         </div>
 
-                        <div class="mb-2 flex items-baseline gap-3">
+                        <!-- 限時特價：2027/01/01 (UTC+8) 起由下方 promo script 自動切回一般價格 -->
+                        <div data-promo="sale">
+                            <span class="inline-block mb-2 px-2.5 py-0.5 rounded-full text-xs font-semibold text-amber-300 bg-amber-500/15 border border-amber-500/30">限時特價</span>
+                            <div class="mb-2 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                                <span class="text-lg font-display font-semibold text-gray-600 line-through">NT$ 699</span>
+                                <span class="text-2xl font-display font-semibold text-gray-500 line-through">NT$ 399</span>
+                                <span class="text-4xl font-display font-bold gradient-text">NT$ 199</span>
+                            </div>
+                            <p class="text-amber-300/90 text-sm mb-2">優惠至 2026/12/31 止</p>
+                        </div>
+                        <div data-promo="regular" class="hidden mb-2 flex-wrap items-baseline gap-3">
                             <span class="text-2xl font-display font-semibold text-gray-500 line-through">NT$ 699</span>
                             <span class="text-4xl font-display font-bold gradient-text">NT$ 399</span>
                         </div>
@@ -1574,7 +1592,7 @@
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                         d="M5 13l4 4L19 7"></path>
                                 </svg>
-                                <span class="text-gray-200">高品質模型<span class="text-violet-400 text-sm ml-1">(解鎖所有高階模型)</span></span>
+                                <span class="text-gray-200">完整高階模型<span class="text-violet-400 text-sm ml-1">(Large V2/V3、Breeze ASR 25/26)</span></span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <svg class="w-5 h-5 text-cyan-400 mt-0.5 flex-shrink-0" fill="none"
@@ -1583,15 +1601,6 @@
                                         d="M5 13l4 4L19 7"></path>
                                 </svg>
                                 <span class="text-gray-200">無限排程任務</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-cyan-400 mt-0.5 flex-shrink-0" fill="none"
-                                    stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M5 13l4 4L19 7"></path>
-                                </svg>
-                                <span class="text-gray-200">GPU 加速<span class="text-amber-400 text-sm ml-1">(速度提升 2-10
-                                        倍)</span></span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <svg class="w-5 h-5 text-cyan-400 mt-0.5 flex-shrink-0" fill="none"
@@ -1628,7 +1637,7 @@
                 <span class="gradient-text">獨家功能</span>
             </h3>
 
-            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 max-w-5xl mx-auto mb-20">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 max-w-4xl mx-auto mb-20">
                 <!-- Feature 1: High Quality Models -->
                 <div class="feature-card p-6 text-center scroll-animate" style="transition-delay: 0.1s;">
                     <div
@@ -1639,9 +1648,9 @@
                             </path>
                         </svg>
                     </div>
-                    <h4 class="font-display font-semibold text-white mb-2">高品質模型</h4>
+                    <h4 class="font-display font-semibold text-white mb-2">完整高階模型</h4>
                     <p class="text-gray-400 text-sm leading-relaxed">
-                        解鎖所有高階模型，轉錄精準度更高
+                        Large V2／V3、Breeze ASR 25／26 等完整高階模型，轉錄精準度更高
                     </p>
                 </div>
 
@@ -1661,26 +1670,7 @@
                     </p>
                 </div>
 
-                <!-- Feature 3: GPU Acceleration -->
-                <div class="feature-card p-6 text-center scroll-animate" style="transition-delay: 0.3s;">
-                    <div
-                        class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-600/30 to-amber-800/30 flex items-center justify-center mx-auto mb-4 border border-amber-500/20">
-                        <svg class="w-7 h-7 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M13 10V3L4 14h7v7l9-11h-7z"></path>
-                        </svg>
-                    </div>
-                    <h4 class="font-display font-semibold text-white mb-2">GPU 加速</h4>
-                    <p class="text-gray-400 text-sm leading-relaxed">
-                        轉錄速度提升 2 至 10 倍，遠離無聊的等待
-                    </p>
-                    <p class="text-gray-500 text-xs mt-2 leading-relaxed">
-                        macOS: Apple Silicon<br>
-                        Windows: NVIDIA (CUDA)
-                    </p>
-                </div>
-
-                <!-- Feature 4: Bilingual Export -->
+                <!-- Feature 3: Bilingual Export -->
                 <div class="feature-card p-6 text-center scroll-animate" style="transition-delay: 0.4s;">
                     <div
                         class="w-14 h-14 rounded-2xl bg-gradient-to-br from-violet-600/30 to-cyan-600/30 flex items-center justify-center mx-auto mb-4 border border-violet-500/20">
@@ -1720,7 +1710,7 @@
                             <tbody class="divide-y divide-dark-border/50">
                                 <tr class="hover:bg-dark-surface/30 transition-colors">
                                     <td class="py-4 px-6 text-gray-300">Whisper 模型</td>
-                                    <td class="py-4 px-6 text-center text-gray-400">Tiny ~ Medium</td>
+                                    <td class="py-4 px-6 text-center text-gray-400">Tiny ~ Medium、Large V3 Turbo</td>
                                     <td class="py-4 px-6 text-center text-white font-medium">全部模型</td>
                                 </tr>
                                 <tr class="hover:bg-dark-surface/30 transition-colors">
@@ -1732,11 +1722,11 @@
                                     <td class="py-4 px-6 text-gray-300">GPU 加速</td>
                                     <td class="py-4 px-6 text-center">
                                         <span
-                                            class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-gray-700/50">
-                                            <svg class="w-4 h-4 text-gray-500" fill="none" stroke="currentColor"
+                                            class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-violet-500/20">
+                                            <svg class="w-4 h-4 text-violet-400" fill="none" stroke="currentColor"
                                                 viewBox="0 0 24 24">
                                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                    d="M6 18L18 6M6 6l12 12"></path>
+                                                    d="M5 13l4 4L19 7"></path>
                                             </svg>
                                         </span>
                                     </td>
@@ -1783,6 +1773,9 @@
                         </table>
                     </div>
                 </div>
+                <p class="text-gray-500 text-xs text-center mt-4 leading-relaxed">
+                    免費版的 GPU 加速、Large V3 Turbo 與 TEA-ASR 自 macOS 1.1.7 起提供；Windows 版維持 1.1.0 的方案內容。
+                </p>
             </div>
         </div>
     </section>
@@ -1817,6 +1810,113 @@
             </div>
         </div>
     </footer>
+
+    <!-- Announcement Modal -->
+    <div id="announcement-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4"
+        role="dialog" aria-modal="true" aria-labelledby="announcement-title">
+        <div class="absolute inset-0 bg-black/70 backdrop-blur-sm" data-announcement-close></div>
+        <div class="relative w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-2xl border border-violet-500/30 p-6 md:p-8 shadow-2xl shadow-violet-900/40"
+            style="background: linear-gradient(160deg, #1a1025 0%, #110b1a 100%);">
+            <button type="button" class="absolute top-4 right-4 text-gray-500 hover:text-white transition-colors"
+                aria-label="關閉" data-announcement-close>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+
+            <h2 id="announcement-title" class="text-2xl font-display font-semibold text-white mb-6">Whispify 公告</h2>
+
+            <div class="space-y-4">
+                <div data-promo="sale" class="rounded-xl border border-amber-500/30 bg-amber-500/10 p-4">
+                    <p class="text-amber-300 font-semibold mb-1">專業版限時特價 NT$ 199</p>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        專業版從 <span class="line-through text-gray-500">NT$ 399</span> 降到 NT$ 199，優惠至 2026/12/31 止。
+                    </p>
+                </div>
+
+                <div class="rounded-xl border border-violet-500/30 bg-violet-500/10 p-4">
+                    <p class="text-violet-300 font-semibold mb-1">Large V3 Turbo、TEA-ASR 與 GPU 加速永久免費</p>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        自 macOS 1.1.7 起，免費版也能使用 Large V3 Turbo、TEA-ASR 1.1（臺灣繁中）兩個模型與 GPU 加速，之後都不會再收費。
+                    </p>
+                </div>
+
+                <div class="rounded-xl border border-dark-border bg-white/5 p-4">
+                    <div data-promo="sale">
+                        <p class="text-white font-semibold mb-1">Windows 版將停止更新</p>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            自 2027/01/01 起，Windows 版不再提供更新，網站上的下載連結也會移除。已經購買的使用者可以繼續使用手上的版本，授權不受影響。
+                        </p>
+                    </div>
+                    <div data-promo="regular" class="hidden">
+                        <p class="text-white font-semibold mb-1">Windows 版已停止更新</p>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            自 2027/01/01 起，Windows 版不再提供更新，網站上的下載連結也已移除。已經購買的使用者可以繼續使用手上的版本，授權不受影響。
+                        </p>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mt-2">
+                        一個人同時維護兩個平台，已經沒有足夠的心力把 Windows 版顧好，考慮很久之後才做了這個決定。謝謝每一位支持 Whispify 的你。
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-6 flex flex-col-reverse sm:flex-row gap-3 sm:justify-end">
+                <button type="button" data-announcement-close
+                    class="px-5 py-2.5 rounded-xl text-sm text-gray-300 border border-dark-border hover:bg-white/5 transition-colors">
+                    知道了
+                </button>
+                <a href="#pricing" data-announcement-close
+                    class="px-5 py-2.5 rounded-xl text-sm font-semibold text-white text-center bg-gradient-to-r from-violet-600 to-cyan-500 hover:opacity-90 transition-opacity">
+                    查看方案
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            // 限時特價截止：2027/01/01 00:00（台灣時間）
+            const SALE_END = Date.parse('2027-01-01T00:00:00+08:00');
+            const saleActive = Date.now() < SALE_END;
+
+            // 依日期切換定價卡與公告內容
+            document.querySelectorAll('[data-promo="sale"]').forEach(el => el.classList.toggle('hidden', !saleActive));
+            document.querySelectorAll('[data-promo="regular"]').forEach(el => {
+                el.classList.toggle('hidden', saleActive);
+                if (!saleActive && el.classList.contains('flex-wrap')) el.classList.add('flex');
+            });
+
+            // 特價期與停止更新後各記一次，截止後公告會再顯示一次（只剩 Windows 公告）
+            const STORAGE_KEY = saleActive
+                ? 'whispify-announcement-2026-12-dismissed'
+                : 'whispify-announcement-2027-01-dismissed';
+            const modal = document.getElementById('announcement-modal');
+            if (!modal) return;
+
+            let dismissed = false;
+            try { dismissed = localStorage.getItem(STORAGE_KEY) === '1'; } catch (e) { }
+            if (dismissed) return;
+
+            function close() {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.style.overflow = '';
+                document.removeEventListener('keydown', onKeydown);
+                try { localStorage.setItem(STORAGE_KEY, '1'); } catch (e) { }
+            }
+
+            function onKeydown(e) {
+                if (e.key === 'Escape') close();
+            }
+
+            modal.querySelectorAll('[data-announcement-close]').forEach(el => el.addEventListener('click', close));
+            document.addEventListener('keydown', onKeydown);
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        })();
+    </script>
 
     <!-- Scroll Animation Script -->
     <script>

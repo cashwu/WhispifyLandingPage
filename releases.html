@@ -465,14 +465,14 @@
                 <div id="releases-macos">
                 <!-- Latest Version Hero -->
                 <div class="max-w-4xl mx-auto mt-16 animate-in delay-1">
-                    <div id="v1.1.6" class="latest-card rounded-3xl p-8 md:p-12">
+                    <div id="v1.1.7" class="latest-card rounded-3xl p-8 md:p-12">
                         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
                             <div>
                                 <p class="font-mono text-xs text-gray-500 uppercase tracking-wider mb-2">Current Version</p>
-                                <div class="version-hero">1.1.6</div>
+                                <div class="version-hero">1.1.7</div>
                             </div>
                             <div class="flex flex-col items-start md:items-end gap-2">
-                                <span class="font-mono text-sm text-gray-400">2026.09.09</span>
+                                <span class="font-mono text-sm text-gray-400">2026.11.30</span>
                                 <span class="font-mono text-xs text-gray-600">Apple Silicon · macOS 14.0+</span>
                             </div>
                         </div>
@@ -483,16 +483,14 @@
                                 <div>
                                     <div class="flex items-center gap-2 mb-4">
                                         <span class="change-tag tag-new">新功能</span>
-                                        <span class="change-tag tag-fixed">修復</span>
                                         <span class="change-tag tag-improved">改進</span>
                                     </div>
                                     <div class="release-content">
                                         <ul>
-                                            <li><strong>新增 TEA-ASR 1.1 語音辨識模型</strong> — 針對台灣繁中優化的本地辨識模型，可搭配長音訊自動分段與時間軸校正</li>
-                                            <li>修正部分影片縮圖產生失敗時，連帶導致影片時長顯示異常的問題</li>
-                                            <li>改善長音訊轉錄的穩定性，減少字幕重複與時間軸錯位的情況</li>
-                                            <li>移除 Qwen 語音辨識本地模型</li>
-                                            <li>調整本地模型清單排序，方便比較同系列模型</li>
+                                            <li><strong>免費版開放 GPU 加速</strong> — 不需升級專業版也能使用 Apple Silicon GPU 加速轉錄</li>
+                                            <li><strong>免費版開放 Large V3 Turbo 與 TEA-ASR 1.1 模型</strong> — Large V2、Large V3、Breeze ASR 25／26 維持專業版提供</li>
+                                            <li>選擇模型時，若原本的模型無法使用，會自動改用預設模型或第一個可用的模型</li>
+                                            <li>更新「升級專業版」頁面的方案說明</li>
                                         </ul>
                                     </div>
                                 </div>
@@ -500,7 +498,7 @@
 
                             <!-- GitHub Link -->
                             <div class="mt-8 pt-6 border-t border-violet-500/10">
-                                <a href="https://github.com/cashwu/WhispifyApp/releases/tag/1.1.6"
+                                <a href="https://github.com/cashwu/WhispifyApp/releases/tag/1.1.7"
                                     target="_blank" rel="noopener noreferrer"
                                     class="github-link inline-flex items-center gap-2 text-sm text-gray-400 hover:text-violet-400 transition-colors">
                                     <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
@@ -519,6 +517,10 @@
                 <!-- Windows Latest Version -->
                 <div id="releases-windows" class="hidden">
                 <div class="max-w-4xl mx-auto mt-16 animate-in delay-1">
+                    <div class="mb-6 rounded-2xl border border-amber-500/30 bg-amber-500/10 p-5">
+                        <p class="text-amber-300 font-semibold mb-1">Windows 版將於 2027/01/01 停止更新</p>
+                        <p class="text-gray-300 text-sm leading-relaxed">自 2027/01/01 起，Windows 版不再提供更新，這裡的下載連結也會移除。已經購買的使用者可以繼續使用手上的版本，授權不受影響。如果想保留安裝檔，請在 2026/12/31 前下載。<a href="faq.html#windows-end-of-updates" class="text-cyan-400 hover:text-violet-400 transition-colors">了解更多</a></p>
+                    </div>
                     <div id="win-v1.1.0" class="latest-card rounded-3xl p-8 md:p-12">
                         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
                             <div>
@@ -588,6 +590,35 @@
                 </div>
 
                 <div class="space-y-3">
+                    <!-- v1.1.6 -->
+                    <details class="changelog-entry rounded-xl animate-in delay-2" id="v1.1.6">
+                        <summary class="p-5 flex flex-col sm:flex-row sm:items-center gap-3">
+                            <div class="flex items-center gap-3 flex-wrap flex-1 min-w-0">
+                                <span class="version-badge text-xl text-white">v1.1.6</span>
+                                <span class="font-mono text-xs text-gray-500">2026.09.09</span>
+                            </div>
+                            <div class="flex items-center gap-2 flex-wrap shrink-0">
+                                <span class="change-tag tag-new">新功能</span>
+                                <span class="change-tag tag-fixed">修復</span>
+                                <span class="change-tag tag-improved">改進</span>
+                                <svg class="expand-icon w-5 h-5 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </summary>
+                        <div class="px-5 pb-5">
+                            <div class="release-content pt-4 border-t border-violet-500/10">
+                                <ul>
+                                    <li><strong>新增 TEA-ASR 1.1 語音辨識模型</strong> — 針對台灣繁中優化的本地辨識模型，可搭配長音訊自動分段與時間軸校正</li>
+                                    <li>修正部分影片縮圖產生失敗時，連帶導致影片時長顯示異常的問題</li>
+                                    <li>改善長音訊轉錄的穩定性，減少字幕重複與時間軸錯位的情況</li>
+                                    <li>移除 Qwen 語音辨識本地模型</li>
+                                    <li>調整本地模型清單排序，方便比較同系列模型</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </details>
+
                     <!-- v1.1.5 -->
                     <details class="changelog-entry rounded-xl animate-in delay-2" id="v1.1.5">
                         <summary class="p-5 flex flex-col sm:flex-row sm:items-center gap-3">

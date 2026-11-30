@@ -573,21 +573,46 @@
                         <div class="faq-content pt-4">
                             <p><strong class="text-violet-400">免費版</strong>包含：</p>
                             <ul>
-                                <li>Whisper 模型：Tiny ~ Medium</li>
+                                <li>Whisper 模型：Tiny ~ Medium、Large V3 Turbo</li>
+                                <li>TEA-ASR 臺灣繁中模型（macOS）</li>
+                                <li>GPU 加速</li>
                                 <li>最多 3 個排程任務</li>
                                 <li>基本字幕匯出（SRT）</li>
                             </ul>
 
                             <p><strong class="text-cyan-400">專業版</strong>額外解鎖：</p>
                             <ul>
-                                <li>全部 Whisper 模型（含 Large V2、V3、V3 Turbo）</li>
+                                <li>完整高階模型（含 Large V2、Large V3、Breeze ASR 25／26）</li>
                                 <li>無限排程任務</li>
-                                <li>GPU 加速（速度提升 2-10 倍）</li>
                                 <li>雙語字幕匯出（原文/譯文/雙語）</li>
                                 <li>可用於 3 台設備</li>
                             </ul>
 
+                            <p class="text-sm text-gray-400">以上為 macOS 1.1.7 起的方案內容。Windows 版維持 1.1.0 的方案：免費版可用 Tiny ~ Medium，GPU 加速與 Large V3 Turbo 需要專業版。</p>
+
                             <p>詳細比較請參考 <a href="index.html#pricing">價格方案</a> 頁面。</p>
+                        </div>
+                    </details>
+
+                    <!-- FAQ: Windows 版停止更新 -->
+                    <details class="faq-item" id="windows-end-of-updates" data-category="license">
+                        <summary class="flex items-center justify-between">
+                            <div class="flex items-center gap-3 min-w-0">
+                                <span class="category-tag tag-license">授權</span>
+                                <h2 class="text-white font-medium">Windows 版還會繼續更新嗎？</h2>
+                            </div>
+                            <svg class="expand-icon w-5 h-5 text-gray-500 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </summary>
+                        <div class="faq-content pt-4">
+                            <p>自 <strong class="text-amber-400">2027/01/01</strong> 起，Windows 版不再提供更新，網站上的 Windows 下載連結也會移除。</p>
+                            <ul>
+                                <li>已經購買的使用者可以繼續使用手上的版本，授權不受影響。</li>
+                                <li>之後不會再有新功能或錯誤修正，也不保證能相容未來的 Windows 更新。</li>
+                                <li>如果想保留安裝檔，請在 2026/12/31 前從 <a href="download.html#win">下載頁</a> 下載。</li>
+                            </ul>
+                            <p>一個人同時維護兩個平台，已經沒有足夠的心力把 Windows 版顧好，考慮很久之後才做了這個決定。謝謝每一位支持 Whispify 的你。</p>
                         </div>
                     </details>
 
@@ -811,7 +836,7 @@
                             </svg>
                         </summary>
                         <div class="faq-content pt-4">
-                            <p>GPU 加速是<strong class="text-cyan-400">專業版</strong>功能，可大幅提升轉錄速度（2-10 倍）。不同平台的硬體需求如下：</p>
+                            <p>GPU 加速可大幅提升轉錄速度（2-10 倍）。macOS 1.1.7 起<strong class="text-violet-400">免費版</strong>也能使用；Windows 版（1.1.0）仍需<strong class="text-cyan-400">專業版</strong>。不同平台的硬體需求如下：</p>
 
                             <div class="space-y-4 mt-4">
                                 <div class="flex gap-4">
