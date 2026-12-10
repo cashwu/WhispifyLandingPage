@@ -33,95 +33,12 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
 
     <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        mono: ['Geist Mono', 'JetBrains Mono', 'monospace'],
-                        body: ['Inter', 'Noto Sans TC', 'sans-serif'],
-                    },
-                    colors: {
-                        violet: {
-                            50: '#F5F3FF',
-                            100: '#EDE9FE',
-                            200: '#DDD6FE',
-                            300: '#C4B5FD',
-                            400: '#A78BFA',
-                            500: '#8B5CF6',
-                            600: '#7C3AED',
-                            700: '#6D28D9',
-                            800: '#5B21B6',
-                            900: '#4C1D95',
-                        },
-                        cyan: {
-                            400: '#22D3EE',
-                            500: '#06B6D4',
-                            600: '#0891B2',
-                        },
-                        dark: {
-                            abyss: '#050208',
-                            primary: '#0A0612',
-                            secondary: '#110B1A',
-                            elevated: '#1A1025',
-                            surface: '#241832',
-                            border: '#2D1F3D',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="theme.css">
     <style>
-        html {
-            scroll-behavior: smooth;
-            color-scheme: dark;
-        }
-
-        body {
-            font-family: 'Inter', 'Noto Sans TC', sans-serif;
-        }
-
-        .gradient-text {
-            background: linear-gradient(135deg, #7C3AED 0%, #A78BFA 50%, #06B6D4 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        html,
-        body {
-            scrollbar-width: thin;
-            scrollbar-color: rgba(124, 58, 237, 0.5) rgba(10, 6, 18, 0.8);
-        }
-
-        ::-webkit-scrollbar {
-            width: 10px;
-            height: 10px;
-            background: rgba(10, 6, 18, 0.8);
-        }
-
-        ::-webkit-scrollbar-track {
-            background: rgba(10, 6, 18, 0.8);
-        }
-
-        ::-webkit-scrollbar-thumb {
-            background: linear-gradient(180deg, rgba(124, 58, 237, 0.6) 0%, rgba(139, 92, 246, 0.6) 100%);
-            border-radius: 5px;
-            border: 2px solid rgba(10, 6, 18, 0.8);
-        }
-
-        ::-webkit-scrollbar-thumb:hover {
-            background: linear-gradient(180deg, rgba(124, 58, 237, 0.8) 0%, rgba(139, 92, 246, 0.8) 100%);
-        }
-
-        ::-webkit-scrollbar-corner {
-            background: rgba(10, 6, 18, 0.8);
-        }
-
         /* Noise Texture Overlay */
         .noise-texture {
             position: fixed;
@@ -135,14 +52,6 @@
             background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
         }
 
-        /* Mesh Gradient Background */
-        .mesh-gradient {
-            background:
-                radial-gradient(ellipse 80% 60% at 10% 20%, rgba(124, 58, 237, 0.12) 0%, transparent 50%),
-                radial-gradient(ellipse 60% 80% at 90% 80%, rgba(6, 182, 212, 0.08) 0%, transparent 50%),
-                radial-gradient(ellipse 100% 50% at 50% 0%, rgba(167, 139, 250, 0.06) 0%, transparent 40%),
-                linear-gradient(180deg, #050208 0%, #0A0612 50%, #110B1A 100%);
-        }
 
         /* Grid Pattern */
         .grid-pattern {
