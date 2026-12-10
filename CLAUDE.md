@@ -9,7 +9,7 @@ Whispify 官方網站與 Landing Page。Whispify 是一款本地端影片字幕�
 ## Tech Stack
 
 - 純靜態 HTML 網站，無 build system、無 npm dependencies
-- **CSS**: Tailwind CSS (CDN)
+- **CSS**: Tailwind CSS (CDN)，共用設定在 `theme.js`、`theme.css`
 - **JS**: Vanilla JavaScript (inline `<script>`)
 - **部署**: Firebase Hosting
 - **語言**: 繁體中文為主，品牌名與技術術語使用英文
@@ -49,10 +49,12 @@ Windows 版本的 hash 統一使用 `win-` 前綴來判斷平台。
 
 ### Design System
 
-- 深色主題：背景 `#050208` 到 `#241832` 漸層
-- 強調色：Violet (`#7C3AED`)、Cyan (`#06B6D4`)、Amber (`#F59E0B`)
-- 毛玻璃卡片效果（glassmorphism）
-- 漸層邊框與發光效果
+- 淺色主題，配色採用 [Catppuccin Latte](https://catppuccin.com/palette/)，只有淺色版
+- 共用樣式：Tailwind 設定在 `theme.js`（`ctp-*` 色票），共用 CSS 與 `--ctp-*` 變數在 `theme.css`；各頁 `<style>` 只放頁面專用樣式
+- 背景 Base `#eff1f5`／Mantle `#e6e9ef`；文字 Text `#4c4f69`、次要文字 Subtext1／Subtext0
+- 強調色：Mauve `#8839ef`（主）、Sapphire `#209fb5`（輔）、Peach `#fe640b`（特價、警示）；按鈕漸層用 Mauve → Blue，白字對比才夠
+- 淺色底上的小字不要直接用 Sapphire／Peach／Green／Yellow，改用 `ctp-*-ink` 加深色
+- 卡片為白色半透明底加 Surface0 細邊框與柔和陰影
 
 ## Conventions
 

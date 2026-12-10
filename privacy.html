@@ -56,8 +56,8 @@
         /* Grid Pattern */
         .grid-pattern {
             background-image:
-                linear-gradient(rgba(124, 58, 237, 0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(124, 58, 237, 0.03) 1px, transparent 1px);
+                linear-gradient(rgb(var(--ctp-mauve) / 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgb(var(--ctp-mauve) / 0.03) 1px, transparent 1px);
             background-size: 60px 60px;
         }
 
@@ -66,30 +66,31 @@
         .hero-shield {
             font-size: clamp(4rem, 12vw, 8rem);
             line-height: 1;
-            background: linear-gradient(135deg, rgba(124, 58, 237, 0.3) 0%, rgba(6, 182, 212, 0.2) 100%);
+            background: linear-gradient(135deg, rgb(var(--ctp-mauve) / 0.3) 0%, rgb(var(--ctp-sapphire) / 0.2) 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
-            filter: drop-shadow(0 0 40px rgba(124, 58, 237, 0.3));
+            filter: drop-shadow(0 0 40px rgb(var(--ctp-mauve) / 0.3));
+            color: #8839ef;
         }
 
         /* Privacy Section Item */
         .privacy-item {
-            background: rgba(26, 16, 37, 0.5);
-            border: 1px solid rgba(124, 58, 237, 0.1);
+            background: rgb(255 255 255 / 0.7);
+            border: 1px solid rgb(var(--ctp-surface0));
             border-radius: 12px;
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
             overflow: hidden;
         }
 
         .privacy-item:hover {
-            border-color: rgba(124, 58, 237, 0.25);
-            background: rgba(26, 16, 37, 0.7);
+            border-color: rgb(var(--ctp-mauve) / 0.25);
+            background: rgb(255 255 255 / 0.85);
         }
 
         .privacy-item[open] {
-            background: rgba(26, 16, 37, 0.85);
-            border-color: rgba(124, 58, 237, 0.35);
+            background: rgb(255 255 255 / 0.95);
+            border-color: rgb(var(--ctp-mauve) / 0.35);
         }
 
         .privacy-item summary {
@@ -118,11 +119,11 @@
         /* Privacy Content */
         .privacy-content {
             padding: 0 24px 24px 24px;
-            border-top: 1px solid rgba(124, 58, 237, 0.1);
+            border-top: 1px solid rgb(var(--ctp-surface0));
         }
 
         .privacy-content p {
-            color: #9CA3AF;
+            color: #5c5f77;
             line-height: 1.8;
             margin-bottom: 1rem;
         }
@@ -138,7 +139,7 @@
         }
 
         .privacy-content li {
-            color: #9CA3AF;
+            color: #5c5f77;
             line-height: 1.8;
             padding-left: 1.25rem;
             position: relative;
@@ -149,29 +150,29 @@
             content: '→';
             position: absolute;
             left: 0;
-            color: #7C3AED;
+            color: #8839ef;
             font-family: 'Geist Mono', monospace;
         }
 
         .privacy-content strong {
-            color: #E5E7EB;
+            color: #4c4f69;
             font-weight: 500;
         }
 
         .privacy-content a {
-            color: #22D3EE;
+            color: #327f97;
             transition: color 0.2s;
         }
 
         .privacy-content a:hover {
-            color: #A78BFA;
+            color: #8839ef;
         }
 
         .privacy-content h3 {
             font-family: 'Outfit', 'Noto Sans TC', sans-serif;
             font-size: 1rem;
             font-weight: 600;
-            color: #C4B5FD;
+            color: #8839ef;
             margin-top: 1.25rem;
             margin-bottom: 0.75rem;
         }
@@ -193,45 +194,45 @@
         }
 
         .tag-data {
-            background: rgba(6, 182, 212, 0.15);
-            color: #22D3EE;
-            border: 1px solid rgba(6, 182, 212, 0.3);
+            background: rgb(var(--ctp-sapphire) / 0.15);
+            color: #327f97;
+            border: 1px solid rgb(var(--ctp-sapphire) / 0.3);
         }
 
         .tag-local {
-            background: rgba(124, 58, 237, 0.15);
-            color: #A78BFA;
-            border: 1px solid rgba(124, 58, 237, 0.3);
+            background: rgb(var(--ctp-mauve) / 0.15);
+            color: #8839ef;
+            border: 1px solid rgb(var(--ctp-mauve) / 0.3);
         }
 
         .tag-thirdparty {
-            background: rgba(244, 114, 182, 0.15);
-            color: #F472B6;
-            border: 1px solid rgba(244, 114, 182, 0.3);
+            background: rgb(var(--ctp-pink) / 0.15);
+            color: #ab67a4;
+            border: 1px solid rgb(var(--ctp-pink) / 0.3);
         }
 
         .tag-security {
-            background: rgba(34, 197, 94, 0.15);
-            color: #4ADE80;
-            border: 1px solid rgba(34, 197, 94, 0.3);
+            background: rgb(var(--ctp-green) / 0.15);
+            color: #448441;
+            border: 1px solid rgb(var(--ctp-green) / 0.3);
         }
 
         .tag-policy {
-            background: rgba(251, 191, 36, 0.15);
-            color: #FCD34D;
-            border: 1px solid rgba(251, 191, 36, 0.3);
+            background: rgb(var(--ctp-yellow) / 0.15);
+            color: #966e43;
+            border: 1px solid rgb(var(--ctp-yellow) / 0.3);
         }
 
         .tag-contact {
-            background: rgba(59, 130, 246, 0.15);
-            color: #60A5FA;
-            border: 1px solid rgba(59, 130, 246, 0.3);
+            background: rgb(var(--ctp-blue) / 0.15);
+            color: #1e66f5;
+            border: 1px solid rgb(var(--ctp-blue) / 0.3);
         }
 
         /* Highlight Box */
         .highlight-box {
-            background: linear-gradient(135deg, rgba(124, 58, 237, 0.1) 0%, rgba(6, 182, 212, 0.05) 100%);
-            border: 1px solid rgba(124, 58, 237, 0.2);
+            background: linear-gradient(135deg, rgb(var(--ctp-mauve) / 0.1) 0%, rgb(var(--ctp-sapphire) / 0.05) 100%);
+            border: 1px solid rgb(var(--ctp-mauve) / 0.2);
             border-radius: 8px;
             padding: 16px;
             margin: 1rem 0;
@@ -243,8 +244,8 @@
 
         /* Hero Card */
         .hero-card {
-            background: linear-gradient(135deg, rgba(124, 58, 237, 0.12) 0%, rgba(6, 182, 212, 0.08) 100%);
-            border: 1px solid rgba(124, 58, 237, 0.25);
+            background: linear-gradient(135deg, rgb(var(--ctp-mauve) / 0.12) 0%, rgb(var(--ctp-sapphire) / 0.08) 100%);
+            border: 1px solid rgb(var(--ctp-mauve) / 0.25);
             position: relative;
             overflow: hidden;
         }
@@ -256,7 +257,7 @@
             left: 0;
             right: 0;
             height: 1px;
-            background: linear-gradient(90deg, transparent, rgba(167, 139, 250, 0.5), rgba(6, 182, 212, 0.3), transparent);
+            background: linear-gradient(90deg, transparent, rgb(var(--ctp-lavender) / 0.5), rgb(var(--ctp-sapphire) / 0.3), transparent);
         }
 
         /* Stagger Animation */
@@ -284,15 +285,13 @@
     </style>
 </head>
 
-<body class="mesh-gradient text-white min-h-screen font-body flex flex-col overflow-x-hidden">
-    <!-- Noise Texture Overlay -->
-    <div class="noise-texture"></div>
+<body class="mesh-gradient text-ctp-text min-h-screen font-body flex flex-col overflow-x-hidden">
 
     <!-- Grid Pattern Overlay -->
     <div class="fixed inset-0 grid-pattern pointer-events-none"></div>
 
     <!-- Header -->
-    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-dark-primary/95 backdrop-blur-xl" id="main-header">
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-ctp-base/85 backdrop-blur-xl border-b border-ctp-surface0/70" id="main-header">
         <div class="container mx-auto px-6">
             <div class="flex items-center justify-between h-16 md:h-20">
                 <!-- Logo -->
@@ -305,16 +304,16 @@
                 <!-- Desktop Navigation -->
                 <nav class="hidden md:flex items-center gap-8">
                     <a href="download.html"
-                        class="text-gray-300 hover:text-white transition-colors text-sm font-medium">下載</a>
+                        class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium">下載</a>
                     <a href="releases.html"
-                        class="text-gray-300 hover:text-white transition-colors text-sm font-medium">版本記錄</a>
+                        class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium">版本記錄</a>
                     <a href="faq.html"
-                        class="text-gray-300 hover:text-white transition-colors text-sm font-medium">常見問題</a>
+                        class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium">常見問題</a>
                     <a href="privacy.html"
-                        class="text-violet-400 text-sm font-medium">隱私政策</a>
+                        class="text-ctp-mauve text-sm font-medium">隱私政策</a>
                 </nav>
                 <!-- Mobile Menu Button -->
-                <button class="md:hidden text-gray-300 hover:text-white transition-colors p-2"
+                <button class="md:hidden text-ctp-subtext1 hover:text-ctp-mauve transition-colors p-2"
                     onclick="toggleMobileMenu()" aria-label="選單">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" id="menu-icon">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
@@ -326,11 +325,11 @@
             </div>
             <!-- Mobile Menu -->
             <div class="md:hidden hidden" id="mobile-menu">
-                <nav class="py-4 border-t border-dark-border/50 flex flex-col gap-4">
-                    <a href="download.html" class="text-gray-300 hover:text-white transition-colors text-sm font-medium py-2">下載</a>
-                    <a href="releases.html" class="text-gray-300 hover:text-white transition-colors text-sm font-medium py-2">版本記錄</a>
-                    <a href="faq.html" class="text-gray-300 hover:text-white transition-colors text-sm font-medium py-2">常見問題</a>
-                    <a href="privacy.html" class="text-violet-400 text-sm font-medium py-2">隱私政策</a>
+                <nav class="py-4 border-t border-ctp-surface0 flex flex-col gap-4">
+                    <a href="download.html" class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium py-2">下載</a>
+                    <a href="releases.html" class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium py-2">版本記錄</a>
+                    <a href="faq.html" class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium py-2">常見問題</a>
+                    <a href="privacy.html" class="text-ctp-mauve text-sm font-medium py-2">隱私政策</a>
                 </nav>
             </div>
         </div>
@@ -343,10 +342,10 @@
             <div class="container mx-auto px-6">
                 <!-- Title -->
                 <div class="max-w-3xl mx-auto text-center mb-12 animate-in">
-                    <p class="font-mono text-sm text-violet-400 tracking-widest uppercase mb-4">Privacy First</p>
-                    <h1 class="text-4xl md:text-5xl font-display font-bold text-white mb-4">隱私政策</h1>
-                    <p class="text-gray-400">您的資料，您的控制</p>
-                    <p class="text-gray-600 text-sm mt-2 font-mono">最後更新：2025 年 12 月</p>
+                    <p class="font-mono text-sm text-ctp-mauve tracking-widest uppercase mb-4">Privacy First</p>
+                    <h1 class="text-4xl md:text-5xl font-display font-bold text-ctp-text mb-4">隱私政策</h1>
+                    <p class="text-ctp-subtext1">您的資料，您的控制</p>
+                    <p class="text-ctp-subtext0 text-sm mt-2 font-mono">最後更新：2025 年 12 月</p>
                 </div>
 
                 <!-- Hero Card - Core Principle -->
@@ -359,10 +358,10 @@
                                 </svg>
                             </div>
                             <div class="text-center md:text-left">
-                                <p class="text-lg md:text-xl text-cyan-400 font-semibold mb-3">
+                                <p class="text-lg md:text-xl text-ctp-sapphire-ink font-semibold mb-3">
                                     核心原則
                                 </p>
-                                <p class="text-gray-300 leading-relaxed">
+                                <p class="text-ctp-text leading-relaxed">
                                     Whispify 的語音辨識功能完全在您的 Mac 本機執行，您的影片和音訊檔案不會上傳至任何伺服器。
                                 </p>
                             </div>
@@ -376,8 +375,8 @@
         <section class="pb-16">
             <div class="container mx-auto px-6 max-w-3xl">
                 <div class="flex items-center justify-between mb-8">
-                    <h2 class="font-mono text-sm text-gray-500 uppercase tracking-wider">Policy Details</h2>
-                    <span class="font-mono text-xs text-gray-600">點擊展開詳情</span>
+                    <h2 class="font-mono text-sm text-ctp-subtext0 uppercase tracking-wider">Policy Details</h2>
+                    <span class="font-mono text-xs text-ctp-subtext0">點擊展開詳情</span>
                 </div>
 
                 <div class="space-y-3">
@@ -386,9 +385,9 @@
                         <summary class="flex items-center justify-between">
                             <div class="flex items-center gap-3 min-w-0">
                                 <span class="category-tag tag-data">資料</span>
-                                <h2 class="text-white font-medium">資料收集</h2>
+                                <h2 class="text-ctp-text font-medium">資料收集</h2>
                             </div>
-                            <svg class="expand-icon w-5 h-5 text-gray-500 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg class="expand-icon w-5 h-5 text-ctp-subtext0 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </summary>
@@ -417,9 +416,9 @@
                         <summary class="flex items-center justify-between">
                             <div class="flex items-center gap-3 min-w-0">
                                 <span class="category-tag tag-local">本機</span>
-                                <h2 class="text-white font-medium">本機語音辨識</h2>
+                                <h2 class="text-ctp-text font-medium">本機語音辨識</h2>
                             </div>
-                            <svg class="expand-icon w-5 h-5 text-gray-500 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg class="expand-icon w-5 h-5 text-ctp-subtext0 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </summary>
@@ -439,9 +438,9 @@
                         <summary class="flex items-center justify-between">
                             <div class="flex items-center gap-3 min-w-0">
                                 <span class="category-tag tag-local">本機</span>
-                                <h2 class="text-white font-medium">資料儲存</h2>
+                                <h2 class="text-ctp-text font-medium">資料儲存</h2>
                             </div>
-                            <svg class="expand-icon w-5 h-5 text-gray-500 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg class="expand-icon w-5 h-5 text-ctp-subtext0 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </summary>
@@ -462,9 +461,9 @@
                         <summary class="flex items-center justify-between">
                             <div class="flex items-center gap-3 min-w-0">
                                 <span class="category-tag tag-thirdparty">第三方</span>
-                                <h2 class="text-white font-medium">AI 翻譯功能</h2>
+                                <h2 class="text-ctp-text font-medium">AI 翻譯功能</h2>
                             </div>
-                            <svg class="expand-icon w-5 h-5 text-gray-500 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg class="expand-icon w-5 h-5 text-ctp-subtext0 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </summary>
@@ -479,7 +478,7 @@
 
                             <div class="highlight-box">
                                 <p>
-                                    <strong class="text-violet-400">重要提示：</strong>使用第三方 API 服務時，請參閱該服務提供商的隱私政策，了解其如何處理傳送的文字資料。
+                                    <strong class="text-ctp-mauve">重要提示：</strong>使用第三方 API 服務時，請參閱該服務提供商的隱私政策，了解其如何處理傳送的文字資料。
                                 </p>
                             </div>
                         </div>
@@ -490,9 +489,9 @@
                         <summary class="flex items-center justify-between">
                             <div class="flex items-center gap-3 min-w-0">
                                 <span class="category-tag tag-thirdparty">第三方</span>
-                                <h2 class="text-white font-medium">第三方服務</h2>
+                                <h2 class="text-ctp-text font-medium">第三方服務</h2>
                             </div>
-                            <svg class="expand-icon w-5 h-5 text-gray-500 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg class="expand-icon w-5 h-5 text-ctp-subtext0 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </summary>
@@ -511,9 +510,9 @@
                         <summary class="flex items-center justify-between">
                             <div class="flex items-center gap-3 min-w-0">
                                 <span class="category-tag tag-security">安全</span>
-                                <h2 class="text-white font-medium">資料安全</h2>
+                                <h2 class="text-ctp-text font-medium">資料安全</h2>
                             </div>
-                            <svg class="expand-icon w-5 h-5 text-gray-500 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg class="expand-icon w-5 h-5 text-ctp-subtext0 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </summary>
@@ -532,9 +531,9 @@
                         <summary class="flex items-center justify-between">
                             <div class="flex items-center gap-3 min-w-0">
                                 <span class="category-tag tag-policy">政策</span>
-                                <h2 class="text-white font-medium">兒童隱私</h2>
+                                <h2 class="text-ctp-text font-medium">兒童隱私</h2>
                             </div>
-                            <svg class="expand-icon w-5 h-5 text-gray-500 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg class="expand-icon w-5 h-5 text-ctp-subtext0 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </summary>
@@ -548,9 +547,9 @@
                         <summary class="flex items-center justify-between">
                             <div class="flex items-center gap-3 min-w-0">
                                 <span class="category-tag tag-policy">政策</span>
-                                <h2 class="text-white font-medium">政策更新</h2>
+                                <h2 class="text-ctp-text font-medium">政策更新</h2>
                             </div>
-                            <svg class="expand-icon w-5 h-5 text-gray-500 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg class="expand-icon w-5 h-5 text-ctp-subtext0 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </summary>
@@ -564,9 +563,9 @@
                         <summary class="flex items-center justify-between">
                             <div class="flex items-center gap-3 min-w-0">
                                 <span class="category-tag tag-contact">聯絡</span>
-                                <h2 class="text-white font-medium">聯絡我們</h2>
+                                <h2 class="text-ctp-text font-medium">聯絡我們</h2>
                             </div>
-                            <svg class="expand-icon w-5 h-5 text-gray-500 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg class="expand-icon w-5 h-5 text-ctp-subtext0 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </summary>
@@ -584,7 +583,7 @@
                 <!-- Back Link -->
                 <div class="text-center mt-16">
                     <a href="index.html"
-                        class="inline-flex items-center gap-2 text-gray-400 hover:text-violet-400 transition-colors">
+                        class="inline-flex items-center gap-2 text-ctp-subtext1 hover:text-ctp-mauve transition-colors">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7">
                             </path>
@@ -597,27 +596,27 @@
     </main>
 
     <!-- Footer -->
-    <footer class="py-8 border-t border-dark-border relative z-10">
+    <footer class="py-8 border-t border-ctp-surface0 relative z-10">
         <div class="container mx-auto px-6">
             <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
-                <p class="text-gray-600 text-sm font-mono">
+                <p class="text-ctp-subtext0 text-sm font-mono">
                     © 2025 Whispify
                 </p>
                 <div class="flex items-center gap-5">
                     <a href="https://www.threads.com/@cashwugeek" target="_blank" rel="noopener noreferrer"
-                        class="text-gray-500 hover:text-violet-400 transition-colors" aria-label="Threads">
+                        class="text-ctp-subtext0 hover:text-ctp-mauve transition-colors" aria-label="Threads">
                         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.96-.065-1.182.408-2.256 1.332-3.023.874-.726 2.132-1.142 3.54-1.17 1.04-.02 1.99.12 2.919.332-.03-.565-.16-1.07-.378-1.467-.39-.708-1.074-1.074-2.036-1.09-.818.007-1.54.245-2.076.69-.556.46-.849 1.004-.918 1.362l-2.014-.398c.158-.82.64-1.708 1.46-2.388.89-.74 2.067-1.15 3.505-1.179 1.593.028 2.843.594 3.715 1.681.755.945 1.105 2.177 1.04 3.665l.013.14c1.16.577 2.065 1.395 2.633 2.397.746 1.316.96 2.86.601 4.34-.428 1.758-1.51 3.266-3.136 4.366-1.532 1.037-3.489 1.596-5.66 1.615zm.87-6.682c1.04-.057 1.828-.4 2.343-1.02.478-.576.818-1.456.939-2.57-.73-.184-1.484-.284-2.253-.268-.984.02-1.798.266-2.353.712-.507.408-.764.933-.723 1.478.037.5.327.944.817 1.252.52.327 1.182.463 1.863.424l-.632-.008z" />
                         </svg>
                     </a>
                     <a href="https://x.com/cashwugeek" target="_blank" rel="noopener noreferrer"
-                        class="text-gray-500 hover:text-cyan-400 transition-colors" aria-label="X">
+                        class="text-ctp-subtext0 hover:text-ctp-sapphire transition-colors" aria-label="X">
                         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
                         </svg>
                     </a>
                     <a href="https://www.facebook.com/cashwugeek/" target="_blank" rel="noopener noreferrer"
-                        class="text-gray-500 hover:text-blue-400 transition-colors" aria-label="Facebook">
+                        class="text-ctp-subtext0 hover:text-ctp-blue transition-colors" aria-label="Facebook">
                         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
                         </svg>

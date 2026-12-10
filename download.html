@@ -56,22 +56,22 @@
         /* Grid Pattern */
         .grid-pattern {
             background-image:
-                linear-gradient(rgba(124, 58, 237, 0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(124, 58, 237, 0.03) 1px, transparent 1px);
+                linear-gradient(rgb(var(--ctp-mauve) / 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgb(var(--ctp-mauve) / 0.03) 1px, transparent 1px);
             background-size: 60px 60px;
         }
 
         /* Terminal Window */
         .terminal-window {
-            background: #0c0c0c;
-            border: 1px solid rgba(124, 58, 237, 0.2);
+            background: #e6e9ef;
+            border: 1px solid rgb(var(--ctp-mauve) / 0.2);
             border-radius: 12px;
             overflow: hidden;
         }
 
         .terminal-header {
-            background: linear-gradient(180deg, #1a1a1a 0%, #141414 100%);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            background: #dce0e8;
+            border-bottom: 1px solid rgb(var(--ctp-surface0));
             padding: 12px 16px;
             display: flex;
             align-items: center;
@@ -93,7 +93,7 @@
             text-align: center;
             font-family: 'Geist Mono', monospace;
             font-size: 12px;
-            color: #666;
+            color: #8c8fa1;
             margin-right: 52px;
         }
 
@@ -105,11 +105,11 @@
         }
 
         .terminal-prompt {
-            color: #22C55E;
+            color: #40a02b;
         }
 
         .terminal-command {
-            color: #e5e7eb;
+            color: #4c4f69;
             word-break: break-all;
         }
 
@@ -120,10 +120,10 @@
             right: 16px;
             transform: translateY(-50%);
             padding: 8px 12px;
-            background: rgba(124, 58, 237, 0.2);
-            border: 1px solid rgba(124, 58, 237, 0.3);
+            background: rgb(var(--ctp-mauve) / 0.2);
+            border: 1px solid rgb(var(--ctp-mauve) / 0.3);
             border-radius: 6px;
-            color: #A78BFA;
+            color: #8839ef;
             font-family: 'Geist Mono', monospace;
             font-size: 12px;
             transition: all 0.2s ease;
@@ -134,14 +134,14 @@
         }
 
         .copy-btn:hover {
-            background: rgba(124, 58, 237, 0.3);
-            color: #C4B5FD;
+            background: rgb(var(--ctp-mauve) / 0.3);
+            color: #8839ef;
         }
 
         .copy-btn.copied {
-            background: rgba(34, 197, 94, 0.2);
-            border-color: rgba(34, 197, 94, 0.3);
-            color: #22C55E;
+            background: rgb(var(--ctp-green) / 0.2);
+            border-color: rgb(var(--ctp-green) / 0.3);
+            color: #40a02b;
         }
 
         /* Tab Buttons */
@@ -149,7 +149,7 @@
             padding: 10px 20px;
             font-family: 'Geist Mono', monospace;
             font-size: 13px;
-            color: #6B7280;
+            color: #6c6f85;
             background: transparent;
             border: 1px solid transparent;
             border-radius: 8px;
@@ -158,27 +158,27 @@
         }
 
         .tab-btn:hover {
-            color: #A78BFA;
+            color: #8839ef;
         }
 
         .tab-btn.active {
-            color: #fff;
-            background: rgba(124, 58, 237, 0.2);
-            border-color: rgba(124, 58, 237, 0.3);
+            color: #4c4f69;
+            background: rgb(var(--ctp-mauve) / 0.2);
+            border-color: rgb(var(--ctp-mauve) / 0.3);
         }
 
         /* Step Card */
         .step-card {
-            background: rgba(26, 16, 37, 0.5);
-            border: 1px solid rgba(124, 58, 237, 0.1);
+            background: rgb(255 255 255 / 0.7);
+            border: 1px solid rgb(var(--ctp-surface0));
             border-radius: 12px;
             padding: 20px;
             transition: all 0.3s ease;
         }
 
         .step-card:hover {
-            border-color: rgba(124, 58, 237, 0.25);
-            background: rgba(26, 16, 37, 0.7);
+            border-color: rgb(var(--ctp-mauve) / 0.25);
+            background: rgb(255 255 255 / 0.85);
         }
 
         .step-number {
@@ -186,7 +186,7 @@
             font-size: 48px;
             font-weight: 700;
             line-height: 1;
-            background: linear-gradient(135deg, rgba(124, 58, 237, 0.3) 0%, rgba(6, 182, 212, 0.2) 100%);
+            background: linear-gradient(135deg, rgb(var(--ctp-mauve) / 0.3) 0%, rgb(var(--ctp-sapphire) / 0.2) 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
@@ -196,11 +196,11 @@
         .inline-code {
             font-family: 'Geist Mono', monospace;
             font-size: 12px;
-            background: rgba(124, 58, 237, 0.15);
-            border: 1px solid rgba(124, 58, 237, 0.2);
+            background: rgb(var(--ctp-mauve) / 0.15);
+            border: 1px solid rgb(var(--ctp-mauve) / 0.2);
             padding: 2px 8px;
             border-radius: 4px;
-            color: #C4B5FD;
+            color: #8839ef;
         }
 
         /* macOS Badge */
@@ -209,12 +209,12 @@
             align-items: center;
             gap: 6px;
             padding: 6px 12px;
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgb(255 255 255 / 0.7);
+            border: 1px solid rgb(var(--ctp-surface0));
             border-radius: 20px;
             font-family: 'Geist Mono', monospace;
             font-size: 12px;
-            color: #9CA3AF;
+            color: #5c5f77;
         }
 
         /* Stagger Animation */
@@ -244,7 +244,7 @@
             padding: 10px 20px;
             font-family: 'Geist Mono', monospace;
             font-size: 13px;
-            color: #6B7280;
+            color: #6c6f85;
             background: transparent;
             border: 1px solid transparent;
             border-radius: 8px;
@@ -253,26 +253,24 @@
         }
 
         .platform-tab-btn:hover {
-            color: #A78BFA;
+            color: #8839ef;
         }
 
         .platform-tab-btn.active {
-            color: #fff;
-            background: rgba(124, 58, 237, 0.2);
-            border-color: rgba(124, 58, 237, 0.3);
+            color: #4c4f69;
+            background: rgb(var(--ctp-mauve) / 0.2);
+            border-color: rgb(var(--ctp-mauve) / 0.3);
         }
     </style>
 </head>
 
-<body class="mesh-gradient text-white min-h-screen font-body flex flex-col">
-    <!-- Noise Texture Overlay -->
-    <div class="noise-texture"></div>
+<body class="mesh-gradient text-ctp-text min-h-screen font-body flex flex-col">
 
     <!-- Grid Pattern Overlay -->
     <div class="fixed inset-0 grid-pattern pointer-events-none"></div>
 
     <!-- Header -->
-    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-dark-primary/95 backdrop-blur-xl" id="main-header">
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-ctp-base/85 backdrop-blur-xl border-b border-ctp-surface0/70" id="main-header">
         <div class="container mx-auto px-6">
             <div class="flex items-center justify-between h-16 md:h-20">
                 <!-- Logo -->
@@ -285,16 +283,16 @@
                 <!-- Desktop Navigation -->
                 <nav class="hidden md:flex items-center gap-8">
                     <a href="download.html"
-                        class="text-violet-400 text-sm font-medium">下載</a>
+                        class="text-ctp-mauve text-sm font-medium">下載</a>
                     <a href="releases.html"
-                        class="text-gray-300 hover:text-white transition-colors text-sm font-medium">版本記錄</a>
+                        class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium">版本記錄</a>
                     <a href="faq.html"
-                        class="text-gray-300 hover:text-white transition-colors text-sm font-medium">常見問題</a>
+                        class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium">常見問題</a>
                     <a href="privacy.html"
-                        class="text-gray-300 hover:text-white transition-colors text-sm font-medium">隱私政策</a>
+                        class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium">隱私政策</a>
                 </nav>
                 <!-- Mobile Menu Button -->
-                <button class="md:hidden text-gray-300 hover:text-white transition-colors p-2"
+                <button class="md:hidden text-ctp-subtext1 hover:text-ctp-mauve transition-colors p-2"
                     onclick="toggleMobileMenu()" aria-label="選單">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" id="menu-icon">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
@@ -306,11 +304,11 @@
             </div>
             <!-- Mobile Menu -->
             <div class="md:hidden hidden" id="mobile-menu">
-                <nav class="py-4 border-t border-dark-border/50 flex flex-col gap-4">
-                    <a href="download.html" class="text-violet-400 text-sm font-medium py-2">下載</a>
-                    <a href="releases.html" class="text-gray-300 hover:text-white transition-colors text-sm font-medium py-2">版本記錄</a>
-                    <a href="faq.html" class="text-gray-300 hover:text-white transition-colors text-sm font-medium py-2">常見問題</a>
-                    <a href="privacy.html" class="text-gray-300 hover:text-white transition-colors text-sm font-medium py-2">隱私政策</a>
+                <nav class="py-4 border-t border-ctp-surface0 flex flex-col gap-4">
+                    <a href="download.html" class="text-ctp-mauve text-sm font-medium py-2">下載</a>
+                    <a href="releases.html" class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium py-2">版本記錄</a>
+                    <a href="faq.html" class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium py-2">常見問題</a>
+                    <a href="privacy.html" class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium py-2">隱私政策</a>
                 </nav>
             </div>
         </div>
@@ -324,11 +322,11 @@
                 <div class="max-w-3xl mx-auto text-center">
                     <!-- Title -->
                     <div class="animate-in">
-                        <p class="font-mono text-sm text-violet-400 tracking-widest uppercase mb-4">Download</p>
-                        <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">
+                        <p class="font-mono text-sm text-ctp-mauve tracking-widest uppercase mb-4">Download</p>
+                        <h1 class="text-4xl md:text-5xl font-bold text-ctp-text mb-4">
                             取得 Whispify
                         </h1>
-                        <p class="text-gray-400 mb-6">本地端影片字幕轉錄與翻譯工具</p>
+                        <p class="text-ctp-subtext1 mb-6">本地端影片字幕轉錄與翻譯工具</p>
 
                         <!-- Platform Badges -->
                         <div id="hero-badge-macos" class="macos-badge mx-auto">
@@ -417,7 +415,7 @@
                             </button>
                         </div>
                     </div>
-                    <p class="mt-4 text-sm text-gray-500 text-center">
+                    <p class="mt-4 text-sm text-ctp-subtext0 text-center">
                         此指令會自動下載、解壓縮、移除隔離標記並開啟應用程式
                     </p>
                 </div>
@@ -430,11 +428,11 @@
                             <div class="flex gap-5">
                                 <div class="step-number">1</div>
                                 <div class="flex-1 pt-2">
-                                    <h3 class="font-semibold text-white mb-2">下載安裝檔</h3>
-                                    <p class="text-gray-400 text-sm mb-4">前往 GitHub Releases 頁面下載最新的 <span class="inline-code">.dmg</span> 檔案</p>
+                                    <h3 class="font-semibold text-ctp-text mb-2">下載安裝檔</h3>
+                                    <p class="text-ctp-subtext1 text-sm mb-4">前往 GitHub Releases 頁面下載最新的 <span class="inline-code">.dmg</span> 檔案</p>
                                     <a href="https://github.com/cashwu/WhispifyApp/releases/tag/1.1.7"
                                         target="_blank" rel="noopener noreferrer"
-                                        class="inline-flex items-center gap-2 text-sm text-violet-400 hover:text-violet-300 transition-colors">
+                                        class="inline-flex items-center gap-2 text-sm text-ctp-mauve hover:text-ctp-mauve transition-colors">
                                         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
                                             <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"></path>
                                         </svg>
@@ -449,8 +447,8 @@
                             <div class="flex gap-5">
                                 <div class="step-number">2</div>
                                 <div class="flex-1 pt-2">
-                                    <h3 class="font-semibold text-white mb-2">安裝應用程式</h3>
-                                    <p class="text-gray-400 text-sm">雙擊 <span class="inline-code">.dmg</span> 檔案，將 <span class="inline-code">Whispify.app</span> 拖曳到 Applications 資料夾</p>
+                                    <h3 class="font-semibold text-ctp-text mb-2">安裝應用程式</h3>
+                                    <p class="text-ctp-subtext1 text-sm">雙擊 <span class="inline-code">.dmg</span> 檔案，將 <span class="inline-code">Whispify.app</span> 拖曳到 Applications 資料夾</p>
                                 </div>
                             </div>
                         </div>
@@ -460,8 +458,8 @@
                             <div class="flex gap-5">
                                 <div class="step-number">3</div>
                                 <div class="flex-1 pt-2">
-                                    <h3 class="font-semibold text-white mb-2">解除 macOS 隔離</h3>
-                                    <p class="text-gray-400 text-sm mb-4">由於應用程式未經 Apple 公證，需在 Terminal 執行以下指令：</p>
+                                    <h3 class="font-semibold text-ctp-text mb-2">解除 macOS 隔離</h3>
+                                    <p class="text-ctp-subtext1 text-sm mb-4">由於應用程式未經 Apple 公證，需在 Terminal 執行以下指令：</p>
                                     <div class="terminal-window">
                                         <div class="terminal-header">
                                             <span class="terminal-dot red"></span>
@@ -484,7 +482,7 @@
                                             </button>
                                         </div>
                                     </div>
-                                    <p class="text-xs text-gray-500 mt-3">此步驟只需執行一次</p>
+                                    <p class="text-xs text-ctp-subtext0 mt-3">此步驟只需執行一次</p>
                                 </div>
                             </div>
                         </div>
@@ -494,8 +492,8 @@
                             <div class="flex gap-5">
                                 <div class="step-number">4</div>
                                 <div class="flex-1 pt-2">
-                                    <h3 class="font-semibold text-white mb-2">開始使用</h3>
-                                    <p class="text-gray-400 text-sm">在 Applications 資料夾或 Launchpad 中找到 Whispify 並開啟</p>
+                                    <h3 class="font-semibold text-ctp-text mb-2">開始使用</h3>
+                                    <p class="text-ctp-subtext1 text-sm">在 Applications 資料夾或 Launchpad 中找到 Whispify 並開啟</p>
                                 </div>
                             </div>
                         </div>
@@ -506,20 +504,20 @@
                 <!-- Windows Installation -->
                 <div id="platform-windows" class="hidden">
                     <div class="grid gap-4">
-                        <div class="rounded-2xl border border-amber-500/30 bg-amber-500/10 p-5">
-                            <p class="text-amber-300 font-semibold mb-1">Windows 版將於 2027/01/01 停止更新</p>
-                            <p class="text-gray-300 text-sm leading-relaxed">自 2027/01/01 起，Windows 版不再提供更新，這裡的下載連結也會移除。已經購買的使用者可以繼續使用手上的版本，授權不受影響。如果想保留安裝檔，請在 2026/12/31 前下載。<a href="faq.html#windows-end-of-updates" class="text-cyan-400 hover:text-violet-400 transition-colors">了解更多</a></p>
+                        <div class="rounded-2xl border border-ctp-peach/30 bg-ctp-peach/10 p-5">
+                            <p class="text-ctp-peach-ink font-semibold mb-1">Windows 版將於 2027/01/01 停止更新</p>
+                            <p class="text-ctp-text text-sm leading-relaxed">自 2027/01/01 起，Windows 版不再提供更新，這裡的下載連結也會移除。已經購買的使用者可以繼續使用手上的版本，授權不受影響。如果想保留安裝檔，請在 2026/12/31 前下載。<a href="faq.html#windows-end-of-updates" class="text-ctp-sapphire-ink hover:text-ctp-mauve transition-colors">了解更多</a></p>
                         </div>
                         <!-- Step 1 -->
                         <div class="step-card">
                             <div class="flex gap-5">
                                 <div class="step-number">1</div>
                                 <div class="flex-1 pt-2">
-                                    <h3 class="font-semibold text-white mb-2">下載安裝檔</h3>
-                                    <p class="text-gray-400 text-sm mb-4">前往 GitHub Releases 頁面下載最新的 <span class="inline-code">.exe</span> 安裝程式</p>
+                                    <h3 class="font-semibold text-ctp-text mb-2">下載安裝檔</h3>
+                                    <p class="text-ctp-subtext1 text-sm mb-4">前往 GitHub Releases 頁面下載最新的 <span class="inline-code">.exe</span> 安裝程式</p>
                                     <a href="https://github.com/cashwu/WhispifyApp/releases/tag/win-1.1.0"
                                         target="_blank" rel="noopener noreferrer"
-                                        class="inline-flex items-center gap-2 text-sm text-violet-400 hover:text-violet-300 transition-colors">
+                                        class="inline-flex items-center gap-2 text-sm text-ctp-mauve hover:text-ctp-mauve transition-colors">
                                         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
                                             <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"></path>
                                         </svg>
@@ -534,8 +532,8 @@
                             <div class="flex gap-5">
                                 <div class="step-number">2</div>
                                 <div class="flex-1 pt-2">
-                                    <h3 class="font-semibold text-white mb-2">執行安裝程式</h3>
-                                    <p class="text-gray-400 text-sm">雙擊 <span class="inline-code">.exe</span> 安裝程式，依照指示完成安裝。支援繁體中文與英文語言選擇。</p>
+                                    <h3 class="font-semibold text-ctp-text mb-2">執行安裝程式</h3>
+                                    <p class="text-ctp-subtext1 text-sm">雙擊 <span class="inline-code">.exe</span> 安裝程式，依照指示完成安裝。支援繁體中文與英文語言選擇。</p>
                                 </div>
                             </div>
                         </div>
@@ -545,8 +543,8 @@
                             <div class="flex gap-5">
                                 <div class="step-number">3</div>
                                 <div class="flex-1 pt-2">
-                                    <h3 class="font-semibold text-white mb-2">開始使用</h3>
-                                    <p class="text-gray-400 text-sm">從開始選單或桌面捷徑啟動 Whispify</p>
+                                    <h3 class="font-semibold text-ctp-text mb-2">開始使用</h3>
+                                    <p class="text-ctp-subtext1 text-sm">從開始選單或桌面捷徑啟動 Whispify</p>
                                 </div>
                             </div>
                         </div>
@@ -556,7 +554,7 @@
                 <!-- Back Link -->
                 <div class="text-center mt-16">
                     <a href="index.html"
-                        class="inline-flex items-center gap-2 text-gray-400 hover:text-violet-400 transition-colors">
+                        class="inline-flex items-center gap-2 text-ctp-subtext1 hover:text-ctp-mauve transition-colors">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
                         </svg>
@@ -568,27 +566,27 @@
     </main>
 
     <!-- Footer -->
-    <footer class="py-8 border-t border-dark-border relative z-10">
+    <footer class="py-8 border-t border-ctp-surface0 relative z-10">
         <div class="container mx-auto px-6">
             <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
-                <p class="text-gray-600 text-sm font-mono">
+                <p class="text-ctp-subtext0 text-sm font-mono">
                     © 2025 Whispify
                 </p>
                 <div class="flex items-center gap-5">
                     <a href="https://www.threads.com/@cashwugeek" target="_blank" rel="noopener noreferrer"
-                        class="text-gray-500 hover:text-violet-400 transition-colors" aria-label="Threads">
+                        class="text-ctp-subtext0 hover:text-ctp-mauve transition-colors" aria-label="Threads">
                         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.96-.065-1.182.408-2.256 1.332-3.023.874-.726 2.132-1.142 3.54-1.17 1.04-.02 1.99.12 2.919.332-.03-.565-.16-1.07-.378-1.467-.39-.708-1.074-1.074-2.036-1.09-.818.007-1.54.245-2.076.69-.556.46-.849 1.004-.918 1.362l-2.014-.398c.158-.82.64-1.708 1.46-2.388.89-.74 2.067-1.15 3.505-1.179 1.593.028 2.843.594 3.715 1.681.755.945 1.105 2.177 1.04 3.665l.013.14c1.16.577 2.065 1.395 2.633 2.397.746 1.316.96 2.86.601 4.34-.428 1.758-1.51 3.266-3.136 4.366-1.532 1.037-3.489 1.596-5.66 1.615zm.87-6.682c1.04-.057 1.828-.4 2.343-1.02.478-.576.818-1.456.939-2.57-.73-.184-1.484-.284-2.253-.268-.984.02-1.798.266-2.353.712-.507.408-.764.933-.723 1.478.037.5.327.944.817 1.252.52.327 1.182.463 1.863.424l-.632-.008z" />
                         </svg>
                     </a>
                     <a href="https://x.com/cashwugeek" target="_blank" rel="noopener noreferrer"
-                        class="text-gray-500 hover:text-cyan-400 transition-colors" aria-label="X">
+                        class="text-ctp-subtext0 hover:text-ctp-sapphire transition-colors" aria-label="X">
                         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
                         </svg>
                     </a>
                     <a href="https://www.facebook.com/cashwugeek/" target="_blank" rel="noopener noreferrer"
-                        class="text-gray-500 hover:text-blue-400 transition-colors" aria-label="Facebook">
+                        class="text-ctp-subtext0 hover:text-ctp-blue transition-colors" aria-label="Facebook">
                         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
                         </svg>
