@@ -10,6 +10,7 @@ Whispify 官方網站與 Landing Page。Whispify 是一款本地端影片字幕�
 
 - 純靜態 HTML 網站，無 build system、無 npm dependencies
 - **CSS**: Tailwind CSS (CDN)，共用設定在 `theme.js`、`theme.css`
+- **共用 JS**: `site.js`（`defer` 載入），目前負責 footer 版權年份：`data-current-year` 元素會自動填入今年
 - **JS**: Vanilla JavaScript (inline `<script>`)
 - **部署**: Firebase Hosting
 - **語言**: 繁體中文為主，品牌名與技術術語使用英文
