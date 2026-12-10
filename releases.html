@@ -365,6 +365,7 @@
                                 <path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801"/>
                             </svg>
                             Windows
+                            <span class="ml-1 px-1.5 py-0.5 rounded border border-ctp-peach/30 bg-ctp-peach/15 text-ctp-peach-ink text-[11px] leading-none">即將移除</span>
                         </span>
                     </button>
                 </div>
@@ -373,14 +374,14 @@
                 <div id="releases-macos">
                 <!-- Latest Version Hero -->
                 <div class="max-w-4xl mx-auto mt-16 animate-in delay-1">
-                    <div id="v1.1.7" class="latest-card rounded-3xl p-8 md:p-12">
+                    <div id="v1.2.0" class="latest-card rounded-3xl p-8 md:p-12">
                         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
                             <div>
                                 <p class="font-mono text-xs text-ctp-subtext0 uppercase tracking-wider mb-2">Current Version</p>
-                                <div class="version-hero">1.1.7</div>
+                                <div class="version-hero">1.2.0</div>
                             </div>
                             <div class="flex flex-col items-start md:items-end gap-2">
-                                <span class="font-mono text-sm text-ctp-subtext1">2026.11.30</span>
+                                <span class="font-mono text-sm text-ctp-subtext1">2026.12.10</span>
                                 <span class="font-mono text-xs text-ctp-subtext0">Apple Silicon · macOS 14.0+</span>
                             </div>
                         </div>
@@ -392,13 +393,15 @@
                                     <div class="flex items-center gap-2 mb-4">
                                         <span class="change-tag tag-new">新功能</span>
                                         <span class="change-tag tag-improved">改進</span>
+                                        <span class="change-tag tag-fixed">修復</span>
                                     </div>
                                     <div class="release-content">
                                         <ul>
-                                            <li><strong>免費版開放 GPU 加速</strong> — 不需升級專業版也能使用 Apple Silicon GPU 加速轉錄</li>
-                                            <li><strong>免費版開放 Large V3 Turbo 與 TEA-ASR 1.1 模型</strong> — Large V2、Large V3、Breeze ASR 25／26 維持專業版提供</li>
-                                            <li>選擇模型時，若原本的模型無法使用，會自動改用預設模型或第一個可用的模型</li>
-                                            <li>更新「升級專業版」頁面的方案說明</li>
+                                            <li><strong>新增 Cohere Transcribe 2.0 語音辨識模型</strong> — 提供 Nano 與 2B 兩種大小，Nano 免費版可用</li>
+                                            <li><strong>外觀模式</strong> — 跟隨系統、淺色或深色</li>
+                                            <li><strong>字型設定</strong> — 可調整 App 介面與字幕區的字型與大小</li>
+                                            <li>移除 Raycast AI 功能</li>
+                                            <li>修正轉錄、翻譯與音訊擷取的多項問題，提升穩定性</li>
                                         </ul>
                                     </div>
                                 </div>
@@ -406,7 +409,7 @@
 
                             <!-- GitHub Link -->
                             <div class="mt-8 pt-6 border-t border-ctp-surface0">
-                                <a href="https://github.com/cashwu/WhispifyApp/releases/tag/1.1.7"
+                                <a href="https://github.com/cashwu/WhispifyApp/releases/tag/1.2.0"
                                     target="_blank" rel="noopener noreferrer"
                                     class="github-link inline-flex items-center gap-2 text-sm text-ctp-subtext1 hover:text-ctp-mauve transition-colors">
                                     <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
@@ -498,6 +501,33 @@
                 </div>
 
                 <div class="space-y-3">
+                    <!-- v1.1.7 -->
+                    <details class="changelog-entry rounded-xl animate-in delay-2" id="v1.1.7">
+                        <summary class="p-5 flex flex-col sm:flex-row sm:items-center gap-3">
+                            <div class="flex items-center gap-3 flex-wrap flex-1 min-w-0">
+                                <span class="version-badge text-xl text-ctp-text">v1.1.7</span>
+                                <span class="font-mono text-xs text-ctp-subtext0">2026.11.30</span>
+                            </div>
+                            <div class="flex items-center gap-2 flex-wrap shrink-0">
+                                <span class="change-tag tag-new">新功能</span>
+                                <span class="change-tag tag-improved">改進</span>
+                                <svg class="expand-icon w-5 h-5 text-ctp-subtext0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </summary>
+                        <div class="px-5 pb-5">
+                            <div class="release-content pt-4 border-t border-ctp-surface0">
+                                <ul>
+                                    <li><strong>免費版開放 GPU 加速</strong> — 不需升級專業版也能使用 Apple Silicon GPU 加速轉錄</li>
+                                    <li><strong>免費版開放 Large V3 Turbo 與 TEA-ASR 1.1 模型</strong> — Large V2、Large V3、Breeze ASR 25／26 維持專業版提供</li>
+                                    <li>選擇模型時，若原本的模型無法使用，會自動改用預設模型或第一個可用的模型</li>
+                                    <li>更新「升級專業版」頁面的方案說明</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </details>
+
                     <!-- v1.1.6 -->
                     <details class="changelog-entry rounded-xl animate-in delay-2" id="v1.1.6">
                         <summary class="p-5 flex flex-col sm:flex-row sm:items-center gap-3">
