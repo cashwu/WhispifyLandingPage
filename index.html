@@ -63,14 +63,14 @@
         .orb-purple {
             width: 500px;
             height: 500px;
-            background: radial-gradient(circle, rgba(124, 58, 237, 0.25) 0%, transparent 70%);
+            background: radial-gradient(circle, rgb(var(--ctp-mauve) / 0.18) 0%, transparent 70%);
             animation: float-orb 20s ease-in-out infinite;
         }
 
         .orb-cyan {
             width: 350px;
             height: 350px;
-            background: radial-gradient(circle, rgba(6, 182, 212, 0.15) 0%, transparent 70%);
+            background: radial-gradient(circle, rgb(var(--ctp-sapphire) / 0.16) 0%, transparent 70%);
             animation: float-orb 25s ease-in-out infinite reverse;
         }
 
@@ -93,7 +93,7 @@
         /* Enhanced Gradient Text */
 
         .gradient-text-warm {
-            background: linear-gradient(135deg, #7C3AED 0%, #EC4899 50%, #F59E0B 100%);
+            background: linear-gradient(135deg, #8839ef 0%, #ea76cb 50%, #fe640b 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
@@ -101,22 +101,23 @@
 
         /* Enhanced Glow Effects */
         .glow-purple {
-            box-shadow: 0 0 40px rgba(124, 58, 237, 0.3);
+            box-shadow: 0 0 40px rgb(var(--ctp-mauve) / 0.3);
         }
 
         .glow-cyan {
-            box-shadow: 0 0 40px rgba(6, 182, 212, 0.3);
+            box-shadow: 0 0 40px rgb(var(--ctp-sapphire) / 0.3);
         }
 
         .card-glow {
-            box-shadow: 0 0 30px rgba(124, 58, 237, 0.1);
+            box-shadow: 0 0 30px rgb(var(--ctp-mauve) / 0.1);
         }
 
         /* Enhanced Glass Card */
         .glass-card {
-            background: linear-gradient(135deg, rgba(26, 16, 37, 0.9) 0%, rgba(17, 11, 26, 0.95) 100%);
+            background: rgb(255 255 255 / 0.7);
             backdrop-filter: blur(20px);
-            border: 1px solid rgba(124, 58, 237, 0.15);
+            border: 1px solid rgb(var(--ctp-surface0));
+            box-shadow: 0 1px 2px rgb(var(--ctp-text) / 0.06);
             position: relative;
         }
 
@@ -127,15 +128,16 @@
             left: 0;
             right: 0;
             height: 1px;
-            background: linear-gradient(90deg, transparent, rgba(167, 139, 250, 0.4), transparent);
+            background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.9), transparent);
             border-radius: inherit;
         }
 
         /* Feature Card V2 - Bento Style */
         .feature-card {
-            background: linear-gradient(135deg, rgba(26, 16, 37, 0.9) 0%, rgba(17, 11, 26, 0.95) 100%);
+            background: rgb(255 255 255 / 0.75);
             backdrop-filter: blur(20px);
-            border: 1px solid rgba(124, 58, 237, 0.1);
+            border: 1px solid rgb(var(--ctp-surface0));
+            box-shadow: 0 1px 3px rgb(var(--ctp-text) / 0.06), 0 8px 24px -12px rgb(var(--ctp-text) / 0.10);
             border-radius: 24px;
             position: relative;
             overflow: hidden;
@@ -149,15 +151,15 @@
             left: 0;
             right: 0;
             height: 1px;
-            background: linear-gradient(90deg, transparent, rgba(167, 139, 250, 0.5), transparent);
+            background: linear-gradient(90deg, transparent, rgb(var(--ctp-mauve) / 0.35), transparent);
         }
 
         .feature-card:hover {
-            border-color: rgba(124, 58, 237, 0.3);
+            border-color: rgb(var(--ctp-mauve) / 0.35);
             transform: translateY(-6px);
             box-shadow:
-                0 20px 40px -15px rgba(124, 58, 237, 0.25),
-                0 0 60px -20px rgba(6, 182, 212, 0.15);
+                0 20px 40px -18px rgb(var(--ctp-mauve) / 0.30),
+                0 8px 24px -16px rgb(var(--ctp-sapphire) / 0.25);
         }
 
         /* Gradient Border Effect */
@@ -171,7 +173,7 @@
             inset: 0;
             padding: 1px;
             border-radius: inherit;
-            background: linear-gradient(135deg, #7C3AED, #06B6D4);
+            background: linear-gradient(135deg, #8839ef, #209fb5);
             -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
             mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
             -webkit-mask-composite: xor;
@@ -186,8 +188,9 @@
 
         /* Enhanced Button */
         .btn-gradient {
-            background: linear-gradient(135deg, #7C3AED 0%, #8B5CF6 50%, #06B6D4 100%);
+            background: linear-gradient(135deg, #8839ef 0%, #7287fd 50%, #1e66f5 100%);
             background-size: 200% 100%;
+            color: #fff;
             background-position: 0% 0%;
             transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
         }
@@ -195,14 +198,14 @@
         .btn-gradient:hover {
             background-position: 100% 0%;
             box-shadow:
-                0 0 30px rgba(124, 58, 237, 0.5),
-                0 0 60px rgba(6, 182, 212, 0.3);
+                0 12px 28px -10px rgb(var(--ctp-mauve) / 0.55),
+                0 8px 24px -14px rgb(var(--ctp-blue) / 0.45);
             transform: translateY(-2px);
         }
 
         /* Legacy radial-bg (keeping for compatibility) */
         .radial-bg {
-            background: radial-gradient(ellipse 80% 50% at 50% 0%, rgba(124, 58, 237, 0.12) 0%, transparent 50%);
+            background: radial-gradient(ellipse 80% 50% at 50% 0%, rgb(var(--ctp-mauve) / 0.12) 0%, transparent 50%);
         }
 
         /* Sound Wave Animation */
@@ -216,7 +219,7 @@
 
         .wave-line {
             width: 3px;
-            background: linear-gradient(180deg, #7C3AED 0%, #06B6D4 100%);
+            background: linear-gradient(180deg, #8839ef 0%, #209fb5 100%);
             border-radius: 3px;
             animation: wave-dance 1s ease-in-out infinite;
         }
@@ -428,7 +431,7 @@
             position: absolute;
             font-size: 8rem;
             font-weight: 800;
-            color: rgba(124, 58, 237, 0.05);
+            color: rgb(var(--ctp-mauve) / 0.08);
             top: -20px;
             left: -10px;
             font-family: 'Outfit', sans-serif;
@@ -508,8 +511,8 @@
         .step-icon:hover {
             transform: perspective(500px) rotateX(-5deg) rotateY(5deg) translateY(-5px) scale(1.05);
             box-shadow:
-                0 25px 50px -12px rgba(124, 58, 237, 0.4),
-                0 0 30px rgba(6, 182, 212, 0.3);
+                0 25px 50px -12px rgb(var(--ctp-mauve) / 0.4),
+                0 0 30px rgb(var(--ctp-sapphire) / 0.3);
         }
 
         .step-icon:hover svg {
@@ -560,12 +563,12 @@
             position: absolute;
             width: 8px;
             height: 8px;
-            background: linear-gradient(135deg, #7C3AED, #06B6D4);
+            background: linear-gradient(135deg, #8839ef, #209fb5);
             border-radius: 50%;
             top: 50%;
             transform: translateY(-50%);
             animation: dot-travel 4s ease-in-out infinite;
-            box-shadow: 0 0 10px rgba(124, 58, 237, 0.8);
+            box-shadow: 0 0 10px rgb(var(--ctp-mauve) / 0.45);
         }
 
         .timeline-dot:nth-child(2) {
@@ -624,16 +627,16 @@
             0%,
             100% {
                 box-shadow:
-                    0 0 20px rgba(124, 58, 237, 0.5),
-                    0 0 40px rgba(124, 58, 237, 0.3),
-                    0 0 60px rgba(167, 139, 250, 0.2);
+                    0 0 20px rgb(var(--ctp-mauve) / 0.25),
+                    0 0 40px rgb(var(--ctp-mauve) / 0.15),
+                    0 0 60px rgb(var(--ctp-lavender) / 0.12);
             }
 
             50% {
                 box-shadow:
-                    0 0 30px rgba(124, 58, 237, 0.7),
-                    0 0 60px rgba(124, 58, 237, 0.5),
-                    0 0 90px rgba(167, 139, 250, 0.3);
+                    0 0 30px rgb(var(--ctp-mauve) / 0.35),
+                    0 0 60px rgb(var(--ctp-mauve) / 0.22),
+                    0 0 90px rgb(var(--ctp-lavender) / 0.16);
             }
         }
 
@@ -660,9 +663,8 @@
             border-radius: 22%;
             transform: perspective(1000px) rotateY(-5deg) rotateX(5deg);
             box-shadow:
-                0 25px 50px -12px rgba(124, 58, 237, 0.4),
-                0 0 0 1px rgba(255, 255, 255, 0.05),
-                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+                0 25px 50px -12px rgb(var(--ctp-mauve) / 0.35),
+                0 0 0 1px rgb(var(--ctp-text) / 0.06);
             transition: transform 0.5s ease;
         }
 
@@ -677,9 +679,9 @@
 
         /* Social Card Gradient Border */
         .social-card {
-            background: rgba(26, 16, 37, 0.6);
+            background: rgb(255 255 255 / 0.7);
             backdrop-filter: blur(20px);
-            border: 1px solid rgba(124, 58, 237, 0.2);
+            border: 1px solid rgb(var(--ctp-mauve) / 0.2);
             position: relative;
             transition: all 0.3s ease;
         }
@@ -690,7 +692,7 @@
             inset: 0;
             border-radius: inherit;
             padding: 1px;
-            background: linear-gradient(135deg, #7C3AED, #06B6D4);
+            background: linear-gradient(135deg, #8839ef, #209fb5);
             -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
             mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
             -webkit-mask-composite: xor;
@@ -710,14 +712,14 @@
 
         /* Icon Container Enhancement */
         .icon-container {
-            background: linear-gradient(135deg, rgba(124, 58, 237, 0.2) 0%, rgba(6, 182, 212, 0.1) 100%);
-            border: 1px solid rgba(124, 58, 237, 0.2);
+            background: linear-gradient(135deg, rgb(var(--ctp-mauve) / 0.10) 0%, rgb(var(--ctp-sapphire) / 0.08) 100%);
+            border: 1px solid rgb(var(--ctp-mauve) / 0.18);
             transition: all 0.3s ease;
         }
 
         .feature-card:hover .icon-container {
-            background: linear-gradient(135deg, rgba(124, 58, 237, 0.3) 0%, rgba(6, 182, 212, 0.2) 100%);
-            border-color: rgba(124, 58, 237, 0.4);
+            background: linear-gradient(135deg, rgb(var(--ctp-mauve) / 0.16) 0%, rgb(var(--ctp-sapphire) / 0.12) 100%);
+            border-color: rgb(var(--ctp-mauve) / 0.35);
             transform: scale(1.05);
         }
 
@@ -736,7 +738,7 @@
         /* Focus States for Accessibility */
         .btn-gradient:focus-visible,
         .social-card:focus-visible {
-            outline: 2px solid #A78BFA;
+            outline: 2px solid #7287fd;
             outline-offset: 2px;
         }
 
@@ -745,7 +747,7 @@
             display: inline-block;
             width: 3px;
             height: 1em;
-            background: linear-gradient(135deg, #7C3AED 0%, #A78BFA 100%);
+            background: linear-gradient(135deg, #8839ef 0%, #7287fd 100%);
             margin-left: 2px;
             animation: cursor-blink 1s step-end infinite;
             vertical-align: text-bottom;
@@ -779,12 +781,10 @@
     </style>
 </head>
 
-<body class="mesh-gradient text-white min-h-screen font-body">
-    <!-- Noise Texture Overlay -->
-    <div class="noise-texture"></div>
+<body class="mesh-gradient text-ctp-text min-h-screen font-body">
 
     <!-- Header Navigation -->
-    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-dark-primary/95 backdrop-blur-xl" id="main-header">
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-ctp-base/85 backdrop-blur-xl border-b border-ctp-surface0/70" id="main-header">
         <div class="container mx-auto px-6">
             <div class="flex items-center justify-between h-16 md:h-20">
                 <!-- Logo -->
@@ -797,17 +797,17 @@
                 <!-- Desktop Navigation -->
                 <nav class="hidden md:flex items-center gap-8">
                     <a href="download.html"
-                        class="text-gray-300 hover:text-white transition-colors text-sm font-medium">下載</a>
+                        class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium">下載</a>
                     <a href="releases.html"
-                        class="text-gray-300 hover:text-white transition-colors text-sm font-medium">版本記錄</a>
+                        class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium">版本記錄</a>
                     <a href="faq.html"
-                        class="text-gray-300 hover:text-white transition-colors text-sm font-medium">常見問題</a>
+                        class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium">常見問題</a>
                     <a href="privacy.html"
-                        class="text-gray-300 hover:text-white transition-colors text-sm font-medium">隱私政策</a>
+                        class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium">隱私政策</a>
                 </nav>
 
                 <!-- Mobile Menu Button -->
-                <button class="md:hidden text-gray-300 hover:text-white transition-colors p-2"
+                <button class="md:hidden text-ctp-subtext1 hover:text-ctp-mauve transition-colors p-2"
                     onclick="toggleMobileMenu()" aria-label="選單">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" id="menu-icon">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -822,15 +822,15 @@
 
             <!-- Mobile Menu -->
             <div class="md:hidden hidden" id="mobile-menu">
-                <nav class="py-4 border-t border-dark-border/50 flex flex-col gap-4">
+                <nav class="py-4 border-t border-ctp-surface0 flex flex-col gap-4">
                     <a href="download.html"
-                        class="text-gray-300 hover:text-white transition-colors text-sm font-medium py-2">下載</a>
+                        class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium py-2">下載</a>
                     <a href="releases.html"
-                        class="text-gray-300 hover:text-white transition-colors text-sm font-medium py-2">版本記錄</a>
+                        class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium py-2">版本記錄</a>
                     <a href="faq.html"
-                        class="text-gray-300 hover:text-white transition-colors text-sm font-medium py-2">常見問題</a>
+                        class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium py-2">常見問題</a>
                     <a href="privacy.html"
-                        class="text-gray-300 hover:text-white transition-colors text-sm font-medium py-2">隱私政策</a>
+                        class="text-ctp-subtext1 hover:text-ctp-mauve transition-colors text-sm font-medium py-2">隱私政策</a>
                 </nav>
             </div>
         </div>
@@ -854,11 +854,11 @@
                     </h1>
 
                     <!-- Tagline with Typewriter -->
-                    <p class="text-xl md:text-2xl text-gray-200 mb-3 font-medium typewriter-line">
+                    <p class="text-xl md:text-2xl text-ctp-text mb-3 font-medium typewriter-line">
                         <span class="typewriter-text" id="typewriter-tagline"></span><span class="typewriter-cursor"
                             id="cursor-tagline"></span>
                     </p>
-                    <p class="text-lg text-gray-400 mb-8 typewriter-line">
+                    <p class="text-lg text-ctp-subtext1 mb-8 typewriter-line">
                         <span class="typewriter-text" id="typewriter-subtitle"></span><span
                             class="typewriter-cursor hidden" id="cursor-subtitle"></span>
                     </p>
@@ -866,7 +866,7 @@
                     <!-- Badges -->
                     <div
                         class="flex flex-wrap justify-center gap-3 mb-10 opacity-0 animate-fade-in-up animate-delay-400">
-                        <span class="px-4 py-2 rounded-full glass-card text-sm text-violet-300 flex items-center gap-2">
+                        <span class="px-4 py-2 rounded-full glass-card text-sm text-ctp-mauve flex items-center gap-2">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z">
@@ -874,7 +874,7 @@
                             </svg>
                             隱私優先
                         </span>
-                        <span class="px-4 py-2 rounded-full glass-card text-sm text-cyan-400 flex items-center gap-2">
+                        <span class="px-4 py-2 rounded-full glass-card text-sm text-ctp-sapphire-ink flex items-center gap-2">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z">
@@ -907,7 +907,7 @@
                         <!-- Glow ring behind icon -->
                         <div class="absolute inset-0 flex items-center justify-center">
                             <div
-                                class="w-48 h-48 md:w-56 md:h-56 lg:w-64 lg:h-64 rounded-full bg-violet-600/20 blur-3xl animate-pulse">
+                                class="w-48 h-48 md:w-56 md:h-56 lg:w-64 lg:h-64 rounded-full bg-ctp-mauve/15 blur-3xl animate-pulse">
                             </div>
                         </div>
 
@@ -946,7 +946,7 @@
         <!-- Scroll indicator -->
         <div
             class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce opacity-0 animate-fade-in-up animate-delay-700">
-            <svg class="w-6 h-6 text-violet-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg class="w-6 h-6 text-ctp-mauve" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 10l5 5 5-5"></path>
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 6l5 5 5-5"></path>
             </svg>
@@ -962,7 +962,7 @@
             <h2 class="text-3xl md:text-4xl font-display font-bold text-center mb-4 scroll-animate">
                 <span class="gradient-text">強大功能</span>
             </h2>
-            <p class="text-gray-400 text-center mb-16 max-w-2xl mx-auto scroll-animate">
+            <p class="text-ctp-subtext1 text-center mb-16 max-w-2xl mx-auto scroll-animate">
                 專為影片創作者和語言學習者設計的完整字幕解決方案
             </p>
 
@@ -972,35 +972,35 @@
                 <div class="feature-card p-8 lg:col-span-2 lg:row-span-2 scroll-animate"
                     style="transition-delay: 0.1s;">
                     <div class="w-14 h-14 rounded-2xl icon-container flex items-center justify-center mb-6">
-                        <svg class="w-7 h-7 text-violet-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg class="w-7 h-7 text-ctp-mauve" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3">
                             </path>
                         </svg>
                     </div>
-                    <h3 class="text-2xl font-display font-semibold mb-3 text-white">本地語音辨識</h3>
-                    <p class="text-gray-400 text-base leading-relaxed mb-6">
+                    <h3 class="text-2xl font-display font-semibold mb-3 text-ctp-text">本地語音辨識</h3>
+                    <p class="text-ctp-subtext1 text-base leading-relaxed mb-6">
                         使用 WhisperKit (Apple CoreML) 在本機進行語音轉文字，不需上傳影片到雲端。完全離線處理，保護你的隱私。
                     </p>
                     <!-- Visual Element -->
                     <div class="flex items-center gap-3 text-sm">
-                        <span class="px-3 py-1 rounded-full bg-violet-600/20 text-violet-400">WhisperKit</span>
-                        <span class="px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-400">CoreML</span>
-                        <span class="px-3 py-1 rounded-full bg-amber-500/20 text-amber-400">離線</span>
+                        <span class="px-3 py-1 rounded-full bg-ctp-mauve/10 text-ctp-mauve">WhisperKit</span>
+                        <span class="px-3 py-1 rounded-full bg-ctp-sapphire/10 text-ctp-sapphire-ink">CoreML</span>
+                        <span class="px-3 py-1 rounded-full bg-ctp-peach/10 text-ctp-peach-ink">離線</span>
                     </div>
                 </div>
 
                 <!-- Feature 2 -->
                 <div class="feature-card p-6 scroll-animate" style="transition-delay: 0.2s;">
                     <div class="w-12 h-12 rounded-xl icon-container flex items-center justify-center mb-4">
-                        <svg class="w-6 h-6 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg class="w-6 h-6 text-ctp-sapphire" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9">
                             </path>
                         </svg>
                     </div>
-                    <h3 class="text-lg font-display font-semibold mb-2 text-white">多語言支援</h3>
-                    <p class="text-gray-400 text-sm">
+                    <h3 class="text-lg font-display font-semibold mb-2 text-ctp-text">多語言支援</h3>
+                    <p class="text-ctp-subtext1 text-sm">
                         支援英文、日文、中文等多種語言的語音辨識
                     </p>
                 </div>
@@ -1008,14 +1008,14 @@
                 <!-- Feature 3 -->
                 <div class="feature-card p-6 scroll-animate" style="transition-delay: 0.3s;">
                     <div class="w-12 h-12 rounded-xl icon-container flex items-center justify-center mb-4">
-                        <svg class="w-6 h-6 text-violet-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg class="w-6 h-6 text-ctp-mauve" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129">
                             </path>
                         </svg>
                     </div>
-                    <h3 class="text-lg font-display font-semibold mb-2 text-white">AI 智慧翻譯</h3>
-                    <p class="text-gray-400 text-sm">
+                    <h3 class="text-lg font-display font-semibold mb-2 text-ctp-text">AI 智慧翻譯</h3>
+                    <p class="text-ctp-subtext1 text-sm">
                         整合 AI 翻譯 API，一鍵將字幕翻譯成繁體中文
                     </p>
                 </div>
@@ -1024,15 +1024,15 @@
                 <div class="feature-card p-6 lg:col-span-2 scroll-animate" style="transition-delay: 0.4s;">
                     <div class="flex flex-col md:flex-row md:items-center gap-4">
                         <div class="w-12 h-12 rounded-xl icon-container flex items-center justify-center flex-shrink-0">
-                            <svg class="w-6 h-6 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg class="w-6 h-6 text-ctp-peach" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4">
                                 </path>
                             </svg>
                         </div>
                         <div>
-                            <h3 class="text-lg font-display font-semibold mb-2 text-white">彈性模型選擇</h3>
-                            <p class="text-gray-400 text-sm">
+                            <h3 class="text-lg font-display font-semibold mb-2 text-ctp-text">彈性模型選擇</h3>
+                            <p class="text-ctp-subtext1 text-sm">
                                 從輕量 Tiny 到高精度 Large，依需求選擇最適合的 Whisper 模型
                             </p>
                         </div>
@@ -1040,23 +1040,23 @@
                     <!-- Model Selector Visual -->
                     <div class="mt-4 flex flex-wrap gap-2">
                         <span
-                            class="px-3 py-1.5 rounded-lg bg-dark-surface text-gray-500 text-xs border border-dark-border">Tiny</span>
+                            class="px-3 py-1.5 rounded-lg bg-ctp-mantle text-ctp-subtext0 text-xs border border-ctp-surface0">Tiny</span>
                         <span
-                            class="px-3 py-1.5 rounded-lg bg-dark-surface text-gray-500 text-xs border border-dark-border">Base</span>
+                            class="px-3 py-1.5 rounded-lg bg-ctp-mantle text-ctp-subtext0 text-xs border border-ctp-surface0">Base</span>
                         <span
-                            class="px-3 py-1.5 rounded-lg bg-dark-surface text-gray-400 text-xs border border-dark-border">Small</span>
+                            class="px-3 py-1.5 rounded-lg bg-ctp-mantle text-ctp-subtext1 text-xs border border-ctp-surface0">Small</span>
                         <span
-                            class="px-3 py-1.5 rounded-lg bg-violet-600/20 text-violet-400 text-xs border border-violet-500/30">Medium</span>
+                            class="px-3 py-1.5 rounded-lg bg-ctp-mauve/10 text-ctp-mauve text-xs border border-ctp-mauve/25">Medium</span>
                         <span
-                            class="px-3 py-1.5 rounded-lg bg-dark-surface text-gray-400 text-xs border border-dark-border">Large</span>
+                            class="px-3 py-1.5 rounded-lg bg-ctp-mantle text-ctp-subtext1 text-xs border border-ctp-surface0">Large</span>
                     </div>
                 </div>
 
                 <!-- Feature 5 - Apple Intelligence (spans 2 cols on lg) -->
                 <div class="feature-card p-6 lg:col-span-2 scroll-animate relative overflow-hidden" style="transition-delay: 0.5s;">
                     <div class="flex flex-col md:flex-row md:items-center gap-4">
-                        <div class="w-12 h-12 rounded-xl icon-container flex items-center justify-center flex-shrink-0 bg-gradient-to-br from-violet-500/20 to-cyan-500/20">
-                            <svg class="w-6 h-6 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <div class="w-12 h-12 rounded-xl icon-container flex items-center justify-center flex-shrink-0 bg-gradient-to-br from-ctp-mauve/10 to-ctp-sapphire/10">
+                            <svg class="w-6 h-6 text-ctp-sapphire" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z">
                                 </path>
@@ -1064,31 +1064,31 @@
                         </div>
                         <div class="flex-1">
                             <div class="flex items-center gap-2 mb-2">
-                                <h3 class="text-lg font-display font-semibold text-white">Apple Intelligence 翻譯</h3>
+                                <h3 class="text-lg font-display font-semibold text-ctp-text">Apple Intelligence 翻譯</h3>
                             </div>
-                            <p class="text-gray-400 text-sm">
+                            <p class="text-ctp-subtext1 text-sm">
                                 支援 Apple Foundation Model 本地翻譯，無需網路、完全隱私
                             </p>
                         </div>
                     </div>
                     <!-- Requirement Badge -->
                     <div class="mt-4 flex items-center gap-2">
-                        <span class="px-3 py-1.5 rounded-lg bg-violet-600/20 text-violet-400 text-xs border border-violet-500/30">macOS 26+</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-dark-surface text-gray-500 text-xs border border-dark-border">Apple Silicon</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-ctp-mauve/10 text-ctp-mauve text-xs border border-ctp-mauve/25">macOS 26+</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-ctp-mantle text-ctp-subtext0 text-xs border border-ctp-surface0">Apple Silicon</span>
                     </div>
                 </div>
 
                 <!-- Feature 6 -->
                 <div class="feature-card p-6 scroll-animate" style="transition-delay: 0.6s;">
                     <div class="w-12 h-12 rounded-xl icon-container flex items-center justify-center mb-4">
-                        <svg class="w-6 h-6 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg class="w-6 h-6 text-ctp-sapphire" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
                             </path>
                         </svg>
                     </div>
-                    <h3 class="text-lg font-display font-semibold mb-2 text-white">SRT 匯出</h3>
-                    <p class="text-gray-400 text-sm">
+                    <h3 class="text-lg font-display font-semibold mb-2 text-ctp-text">SRT 匯出</h3>
+                    <p class="text-ctp-subtext1 text-sm">
                         支援原文、翻譯、雙語三種字幕格式匯出
                     </p>
                 </div>
@@ -1096,13 +1096,13 @@
                 <!-- Feature 7 -->
                 <div class="feature-card p-6 scroll-animate" style="transition-delay: 0.7s;">
                     <div class="w-12 h-12 rounded-xl icon-container flex items-center justify-center mb-4">
-                        <svg class="w-6 h-6 text-violet-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg class="w-6 h-6 text-ctp-mauve" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M4 6h16M4 10h16M4 14h16M4 18h16"></path>
                         </svg>
                     </div>
-                    <h3 class="text-lg font-display font-semibold mb-2 text-white">自動佇列處理</h3>
-                    <p class="text-gray-400 text-sm">
+                    <h3 class="text-lg font-display font-semibold mb-2 text-ctp-text">自動佇列處理</h3>
+                    <p class="text-ctp-subtext1 text-sm">
                         批次匯入影片，自動排隊轉錄
                     </p>
                 </div>
@@ -1111,7 +1111,7 @@
                 <div class="feature-card p-6 lg:col-span-2 scroll-animate relative overflow-hidden" style="transition-delay: 0.8s;">
                     <div class="flex flex-col md:flex-row md:items-start gap-4">
                         <div class="w-12 h-12 rounded-xl icon-container flex items-center justify-center flex-shrink-0">
-                            <svg class="w-6 h-6 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg class="w-6 h-6 text-ctp-peach" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z">
                                 </path>
@@ -1119,19 +1119,19 @@
                         </div>
                         <div class="flex-1">
                             <div class="flex items-center gap-2 mb-2">
-                                <h3 class="text-lg font-display font-semibold text-white">Cohere Transcribe 2.0</h3>
-                                <span class="px-2 py-0.5 rounded-full bg-cyan-500/20 text-cyan-400 text-xs font-medium border border-cyan-500/30">NEW</span>
+                                <h3 class="text-lg font-display font-semibold text-ctp-text">Cohere Transcribe 2.0</h3>
+                                <span class="px-2 py-0.5 rounded-full bg-ctp-sapphire/10 text-ctp-sapphire-ink text-xs font-medium border border-ctp-sapphire/25">NEW</span>
                             </div>
-                            <p class="text-gray-400 text-sm">
+                            <p class="text-ctp-subtext1 text-sm">
                                 新增 Cohere Transcribe 2.0 語音辨識模型，在本機離線執行，提供 nano 與 2B 兩種大小
                             </p>
                         </div>
                     </div>
                     <div class="mt-4 flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 rounded-lg bg-violet-600/20 text-violet-400 text-xs border border-violet-500/30">nano</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-amber-600/20 text-amber-400 text-xs border border-amber-500/30">2B</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-cyan-600/20 text-cyan-400 text-xs border border-cyan-500/30">本機離線</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-dark-surface text-gray-500 text-xs border border-dark-border">macOS</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-ctp-mauve/10 text-ctp-mauve text-xs border border-ctp-mauve/25">nano</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-ctp-peach/10 text-ctp-peach-ink text-xs border border-ctp-peach/25">2B</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-ctp-sapphire/10 text-ctp-sapphire-ink text-xs border border-ctp-sapphire/25">本機離線</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-ctp-mantle text-ctp-subtext0 text-xs border border-ctp-surface0">macOS</span>
                     </div>
                 </div>
 
@@ -1139,24 +1139,24 @@
                 <div class="feature-card p-6 lg:col-span-2 scroll-animate relative overflow-hidden" style="transition-delay: 0.9s;">
                     <div class="flex flex-col md:flex-row md:items-start gap-4">
                         <div class="w-12 h-12 rounded-xl icon-container flex items-center justify-center flex-shrink-0">
-                            <svg class="w-6 h-6 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg class="w-6 h-6 text-ctp-peach" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M13 10V3L4 14h7v7l9-11h-7z">
                                 </path>
                             </svg>
                         </div>
                         <div class="flex-1">
-                            <h3 class="text-lg font-display font-semibold mb-2 text-white">Groq 極速轉錄</h3>
-                            <p class="text-gray-400 text-sm">
+                            <h3 class="text-lg font-display font-semibold mb-2 text-ctp-text">Groq 極速轉錄</h3>
+                            <p class="text-ctp-subtext1 text-sm">
                                 透過 Groq API 實現雲端超高速語音辨識，大幅縮短等待時間。需提供 Groq API Key。
                             </p>
                         </div>
                     </div>
                     <div class="mt-4 flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 rounded-lg bg-violet-600/20 text-violet-400 text-xs border border-violet-500/30">whisper-large-v3</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-amber-600/20 text-amber-400 text-xs border border-amber-500/30">whisper-large-v3-turbo</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-cyan-600/20 text-cyan-400 text-xs border border-cyan-500/30">雲端</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-dark-surface text-gray-500 text-xs border border-dark-border">需 API Key</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-ctp-mauve/10 text-ctp-mauve text-xs border border-ctp-mauve/25">whisper-large-v3</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-ctp-peach/10 text-ctp-peach-ink text-xs border border-ctp-peach/25">whisper-large-v3-turbo</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-ctp-sapphire/10 text-ctp-sapphire-ink text-xs border border-ctp-sapphire/25">雲端</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-ctp-mantle text-ctp-subtext0 text-xs border border-ctp-surface0">需 API Key</span>
                     </div>
                 </div>
             </div>
@@ -1164,7 +1164,7 @@
     </section>
 
     <!-- How it Works Section -->
-    <section class="py-24 bg-dark-secondary relative overflow-hidden">
+    <section class="py-24 bg-ctp-mantle/60 relative overflow-hidden">
         <!-- Background Orb -->
         <div class="gradient-orb orb-purple absolute -top-32 -right-64 opacity-30"></div>
 
@@ -1172,7 +1172,7 @@
             <h2 class="text-3xl md:text-4xl font-display font-bold text-center mb-4 scroll-animate">
                 <span class="gradient-text">使用方式</span>
             </h2>
-            <p class="text-gray-400 text-center mb-16 max-w-2xl mx-auto scroll-animate">
+            <p class="text-ctp-subtext1 text-center mb-16 max-w-2xl mx-auto scroll-animate">
                 只需四個簡單步驟，即可完成影片字幕轉錄
             </p>
 
@@ -1183,9 +1183,9 @@
                     <svg class="w-full h-full" preserveAspectRatio="none">
                         <defs>
                             <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-                                <stop offset="0%" style="stop-color:#7C3AED;stop-opacity:1" />
-                                <stop offset="50%" style="stop-color:#06B6D4;stop-opacity:1" />
-                                <stop offset="100%" style="stop-color:#7C3AED;stop-opacity:1" />
+                                <stop offset="0%" style="stop-color:#8839ef;stop-opacity:1" />
+                                <stop offset="50%" style="stop-color:#209fb5;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#8839ef;stop-opacity:1" />
                             </linearGradient>
                         </defs>
                         <line x1="0%" y1="50%" x2="100%" y2="50%" stroke="url(#lineGradient)" stroke-width="2"
@@ -1202,17 +1202,17 @@
                     <span class="step-number-bg">1</span>
                     <div class="relative z-10 text-center">
                         <div
-                            class="step-icon step-icon-float step-icon-float-delay-1 w-20 h-20 rounded-2xl bg-gradient-to-br from-violet-600 to-violet-700 flex items-center justify-center mx-auto mb-6 shadow-lg shadow-violet-600/30 cursor-pointer">
+                            class="step-icon step-icon-float step-icon-float-delay-1 w-20 h-20 rounded-2xl bg-gradient-to-br from-ctp-mauve to-ctp-lavender flex items-center justify-center mx-auto mb-6 shadow-lg shadow-ctp-mauve/25 cursor-pointer">
                             <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4M4 20h16a1 1 0 001-1V5a1 1 0 00-1-1H4a1 1 0 00-1 1v14a1 1 0 001 1z">
                                 </path>
                             </svg>
                         </div>
-                        <span class="text-cyan-400 font-semibold text-sm tracking-wider uppercase mb-2 block">Step
+                        <span class="text-ctp-sapphire-ink font-semibold text-sm tracking-wider uppercase mb-2 block">Step
                             01</span>
-                        <h3 class="text-xl font-display font-semibold mb-2 text-white">匯入影片</h3>
-                        <p class="text-gray-400 text-sm">拖放或選擇影片檔案</p>
+                        <h3 class="text-xl font-display font-semibold mb-2 text-ctp-text">匯入影片</h3>
+                        <p class="text-ctp-subtext1 text-sm">拖放或選擇影片檔案</p>
                     </div>
                 </div>
 
@@ -1221,17 +1221,17 @@
                     <span class="step-number-bg">2</span>
                     <div class="relative z-10 text-center">
                         <div
-                            class="step-icon step-icon-float step-icon-float-delay-2 w-20 h-20 rounded-2xl bg-gradient-to-br from-violet-500 to-cyan-600 flex items-center justify-center mx-auto mb-6 shadow-lg shadow-cyan-600/30 cursor-pointer">
+                            class="step-icon step-icon-float step-icon-float-delay-2 w-20 h-20 rounded-2xl bg-gradient-to-br from-ctp-lavender to-ctp-sapphire flex items-center justify-center mx-auto mb-6 shadow-lg shadow-ctp-sapphire/25 cursor-pointer">
                             <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3">
                                 </path>
                             </svg>
                         </div>
-                        <span class="text-cyan-400 font-semibold text-sm tracking-wider uppercase mb-2 block">Step
+                        <span class="text-ctp-sapphire-ink font-semibold text-sm tracking-wider uppercase mb-2 block">Step
                             02</span>
-                        <h3 class="text-xl font-display font-semibold mb-2 text-white">語音轉錄</h3>
-                        <p class="text-gray-400 text-sm">選擇 Whisper 模型，開始辨識</p>
+                        <h3 class="text-xl font-display font-semibold mb-2 text-ctp-text">語音轉錄</h3>
+                        <p class="text-ctp-subtext1 text-sm">選擇 Whisper 模型，開始辨識</p>
                     </div>
                 </div>
 
@@ -1240,17 +1240,17 @@
                     <span class="step-number-bg">3</span>
                     <div class="relative z-10 text-center">
                         <div
-                            class="step-icon step-icon-float step-icon-float-delay-3 w-20 h-20 rounded-2xl bg-gradient-to-br from-cyan-500 to-violet-600 flex items-center justify-center mx-auto mb-6 shadow-lg shadow-violet-600/30 cursor-pointer">
+                            class="step-icon step-icon-float step-icon-float-delay-3 w-20 h-20 rounded-2xl bg-gradient-to-br from-ctp-sapphire to-ctp-mauve flex items-center justify-center mx-auto mb-6 shadow-lg shadow-ctp-mauve/25 cursor-pointer">
                             <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129">
                                 </path>
                             </svg>
                         </div>
-                        <span class="text-cyan-400 font-semibold text-sm tracking-wider uppercase mb-2 block">Step
+                        <span class="text-ctp-sapphire-ink font-semibold text-sm tracking-wider uppercase mb-2 block">Step
                             03</span>
-                        <h3 class="text-xl font-display font-semibold mb-2 text-white">AI 翻譯</h3>
-                        <p class="text-gray-400 text-sm">一鍵翻譯成繁體中文</p>
+                        <h3 class="text-xl font-display font-semibold mb-2 text-ctp-text">AI 翻譯</h3>
+                        <p class="text-ctp-subtext1 text-sm">一鍵翻譯成繁體中文</p>
                     </div>
                 </div>
 
@@ -1259,17 +1259,17 @@
                     <span class="step-number-bg">4</span>
                     <div class="relative z-10 text-center">
                         <div
-                            class="step-icon step-icon-float step-icon-float-delay-4 w-20 h-20 rounded-2xl bg-gradient-to-br from-violet-600 to-violet-700 flex items-center justify-center mx-auto mb-6 shadow-lg shadow-violet-600/30 cursor-pointer">
+                            class="step-icon step-icon-float step-icon-float-delay-4 w-20 h-20 rounded-2xl bg-gradient-to-br from-ctp-mauve to-ctp-lavender flex items-center justify-center mx-auto mb-6 shadow-lg shadow-ctp-mauve/25 cursor-pointer">
                             <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
                                 </path>
                             </svg>
                         </div>
-                        <span class="text-cyan-400 font-semibold text-sm tracking-wider uppercase mb-2 block">Step
+                        <span class="text-ctp-sapphire-ink font-semibold text-sm tracking-wider uppercase mb-2 block">Step
                             04</span>
-                        <h3 class="text-xl font-display font-semibold mb-2 text-white">匯出字幕</h3>
-                        <p class="text-gray-400 text-sm">匯出 SRT 字幕檔</p>
+                        <h3 class="text-xl font-display font-semibold mb-2 text-ctp-text">匯出字幕</h3>
+                        <p class="text-ctp-subtext1 text-sm">匯出 SRT 字幕檔</p>
                     </div>
                 </div>
             </div>
@@ -1282,7 +1282,7 @@
             <h2 class="text-3xl md:text-4xl font-display font-bold text-center mb-4 scroll-animate">
                 <span class="gradient-text">支援平台</span>
             </h2>
-            <p class="text-gray-400 text-center mb-16 max-w-2xl mx-auto scroll-animate">
+            <p class="text-ctp-subtext1 text-center mb-16 max-w-2xl mx-auto scroll-animate">
                 支援 macOS 與 Windows 雙平台
             </p>
 
@@ -1291,25 +1291,25 @@
                 <div class="feature-card p-8 scroll-animate-left relative overflow-hidden"
                     style="transition-delay: 0.1s;">
                     <!-- Glow Effect - Amber for "coming soon" anticipation -->
-                    <div class="absolute -top-20 -right-20 w-40 h-40 bg-amber-500/10 rounded-full blur-3xl"></div>
+                    <div class="absolute -top-20 -right-20 w-40 h-40 bg-ctp-peach/10 rounded-full blur-3xl"></div>
 
                     <div class="flex items-start gap-5">
                         <div
-                            class="w-20 h-20 rounded-2xl bg-gradient-to-br from-dark-elevated to-dark-surface flex items-center justify-center flex-shrink-0 border border-dark-border shadow-lg">
-                            <svg class="w-12 h-12 text-white" viewBox="0 0 24 24" fill="currentColor">
+                            class="w-20 h-20 rounded-2xl bg-gradient-to-br from-white to-ctp-mantle flex items-center justify-center flex-shrink-0 border border-ctp-surface0 shadow-lg">
+                            <svg class="w-12 h-12 text-ctp-text" viewBox="0 0 24 24" fill="currentColor">
                                 <path
                                     d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
                             </svg>
                         </div>
                         <div class="flex-1 min-w-0">
                             <div class="flex items-center gap-3 mb-2 flex-wrap">
-                                <h3 class="text-2xl font-display font-semibold text-white">macOS</h3>
+                                <h3 class="text-2xl font-display font-semibold text-ctp-text">macOS</h3>
                             </div>
-                            <p class="text-gray-400 text-sm mb-4">
+                            <p class="text-ctp-subtext1 text-sm mb-4">
                                 系統需求：macOS 14.0 (Sonoma) 或以上，僅支援 Apple Silicon
                             </p>
                             <div class="flex flex-wrap gap-2">
-                                <span class="px-2 py-1 rounded bg-dark-surface text-gray-500 text-xs">Apple
+                                <span class="px-2 py-1 rounded bg-ctp-mantle text-ctp-subtext0 text-xs">Apple
                                     Silicon</span>
                             </div>
                         </div>
@@ -1320,26 +1320,26 @@
                 <div class="feature-card p-8 scroll-animate-right relative overflow-hidden"
                     style="transition-delay: 0.2s;">
                     <!-- Glow Effect -->
-                    <div class="absolute -top-20 -right-20 w-40 h-40 bg-cyan-500/10 rounded-full blur-3xl"></div>
+                    <div class="absolute -top-20 -right-20 w-40 h-40 bg-ctp-sapphire/10 rounded-full blur-3xl"></div>
 
                     <div class="flex items-start gap-5">
                         <div
-                            class="w-20 h-20 rounded-2xl bg-gradient-to-br from-dark-elevated to-dark-surface flex items-center justify-center flex-shrink-0 border border-dark-border shadow-lg">
-                            <svg class="w-10 h-10 text-white" viewBox="0 0 24 24" fill="currentColor">
+                            class="w-20 h-20 rounded-2xl bg-gradient-to-br from-white to-ctp-mantle flex items-center justify-center flex-shrink-0 border border-ctp-surface0 shadow-lg">
+                            <svg class="w-10 h-10 text-ctp-text" viewBox="0 0 24 24" fill="currentColor">
                                 <path
                                     d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801" />
                             </svg>
                         </div>
                         <div class="flex-1 min-w-0">
                             <div class="flex items-center gap-3 mb-2 flex-wrap">
-                                <h3 class="text-2xl font-display font-semibold text-white">Windows</h3>
+                                <h3 class="text-2xl font-display font-semibold text-ctp-text">Windows</h3>
                             </div>
-                            <p class="text-gray-400 text-sm mb-4">
+                            <p class="text-ctp-subtext1 text-sm mb-4">
                                 系統需求：Windows 10+ (64-bit)，GPU 加速需 NVIDIA (CUDA)
                             </p>
                             <div class="flex flex-wrap gap-2">
-                                <span class="px-2 py-1 rounded bg-dark-surface text-gray-500 text-xs">Windows 10+</span>
-                                <span class="px-2 py-1 rounded bg-dark-surface text-gray-500 text-xs">NVIDIA CUDA</span>
+                                <span class="px-2 py-1 rounded bg-ctp-mantle text-ctp-subtext0 text-xs">Windows 10+</span>
+                                <span class="px-2 py-1 rounded bg-ctp-mantle text-ctp-subtext0 text-xs">NVIDIA CUDA</span>
                             </div>
                         </div>
                     </div>
@@ -1349,7 +1349,7 @@
     </section>
 
     <!-- Pricing Section -->
-    <section id="pricing" class="py-24 bg-dark-secondary relative overflow-hidden">
+    <section id="pricing" class="py-24 bg-ctp-mantle/60 relative overflow-hidden">
         <!-- Background Orbs -->
         <div class="gradient-orb orb-purple absolute -top-32 -left-64 opacity-40"></div>
         <div class="gradient-orb orb-cyan absolute bottom-0 -right-32 opacity-30"></div>
@@ -1359,7 +1359,7 @@
             <h2 class="text-3xl md:text-4xl font-display font-bold text-center mb-4 scroll-animate">
                 <span class="gradient-text">選擇適合你的方案</span>
             </h2>
-            <p class="text-gray-400 text-center mb-16 max-w-2xl mx-auto scroll-animate">
+            <p class="text-ctp-subtext1 text-center mb-16 max-w-2xl mx-auto scroll-animate">
                 從免費版開始體驗，隨時升級解鎖更多強大功能
             </p>
 
@@ -1368,76 +1368,76 @@
                 <!-- Free Plan Card -->
                 <div class="feature-card p-8 scroll-animate-left relative" style="transition-delay: 0.1s;">
                     <div class="mb-6">
-                        <h3 class="text-2xl font-display font-semibold text-white mb-2">免費版</h3>
-                        <p class="text-gray-400 text-sm">基本功能，輕鬆上手</p>
+                        <h3 class="text-2xl font-display font-semibold text-ctp-text mb-2">免費版</h3>
+                        <p class="text-ctp-subtext1 text-sm">基本功能，輕鬆上手</p>
                     </div>
 
                     <div class="mb-8">
-                        <span class="text-4xl font-display font-bold text-white">NT$ 0</span>
-                        <span class="text-gray-500 ml-2">/ 永久免費</span>
+                        <span class="text-4xl font-display font-bold text-ctp-text">NT$ 0</span>
+                        <span class="text-ctp-subtext0 ml-2">/ 永久免費</span>
                     </div>
 
                     <ul class="space-y-4 mb-8">
                         <li class="flex items-start gap-3">
-                            <svg class="w-5 h-5 text-violet-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
+                            <svg class="w-5 h-5 text-ctp-mauve mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
                                 viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M5 13l4 4L19 7"></path>
                             </svg>
-                            <span class="text-gray-300">Whisper 模型 Tiny ~ Medium、Large V3 Turbo</span>
+                            <span class="text-ctp-text">Whisper 模型 Tiny ~ Medium、Large V3 Turbo</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <svg class="w-5 h-5 text-violet-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
+                            <svg class="w-5 h-5 text-ctp-mauve mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
                                 viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M5 13l4 4L19 7"></path>
                             </svg>
-                            <span class="text-gray-300">TEA-ASR 臺灣繁中模型<span class="text-gray-500 text-sm ml-1">(macOS)</span></span>
+                            <span class="text-ctp-text">TEA-ASR 臺灣繁中模型<span class="text-ctp-subtext0 text-sm ml-1">(macOS)</span></span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <svg class="w-5 h-5 text-violet-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
+                            <svg class="w-5 h-5 text-ctp-mauve mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
                                 viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M5 13l4 4L19 7"></path>
                             </svg>
-                            <span class="text-gray-300">Cohere Transcribe 2.0 nano<span class="text-gray-500 text-sm ml-1">(macOS)</span></span>
+                            <span class="text-ctp-text">Cohere Transcribe 2.0 nano<span class="text-ctp-subtext0 text-sm ml-1">(macOS)</span></span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <svg class="w-5 h-5 text-violet-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
+                            <svg class="w-5 h-5 text-ctp-mauve mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
                                 viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M5 13l4 4L19 7"></path>
                             </svg>
-                            <span class="text-gray-300">3 個排程任務</span>
+                            <span class="text-ctp-text">3 個排程任務</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <svg class="w-5 h-5 text-violet-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
+                            <svg class="w-5 h-5 text-ctp-mauve mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
                                 viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M5 13l4 4L19 7"></path>
                             </svg>
-                            <span class="text-gray-300">基本字幕匯出（SRT）</span>
+                            <span class="text-ctp-text">基本字幕匯出（SRT）</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <svg class="w-5 h-5 text-violet-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
+                            <svg class="w-5 h-5 text-ctp-mauve mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
                                 viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M5 13l4 4L19 7"></path>
                             </svg>
-                            <span class="text-gray-300">GPU 加速</span>
+                            <span class="text-ctp-text">GPU 加速</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <svg class="w-5 h-5 text-gray-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
+                            <svg class="w-5 h-5 text-ctp-subtext0 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
                                 viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M6 18L18 6M6 6l12 12"></path>
                             </svg>
-                            <span class="text-gray-500">雙語字幕匯出</span>
+                            <span class="text-ctp-subtext0">雙語字幕匯出</span>
                         </li>
                     </ul>
 
                     <a href="download.html"
-                        class="block w-full py-4 rounded-xl font-semibold text-white bg-dark-surface border border-dark-border hover:border-violet-500/50 hover:bg-dark-elevated transition-all duration-300 text-center">
+                        class="block w-full py-4 rounded-xl font-semibold text-ctp-text bg-white border border-ctp-surface1 hover:border-ctp-mauve/40 hover:text-ctp-mauve transition-all duration-300 text-center">
                         開始使用
                     </a>
                 </div>
@@ -1447,25 +1447,25 @@
                     style="transition-delay: 0.2s;">
                     <!-- Gradient Border Effect -->
                     <div
-                        class="absolute inset-0 rounded-3xl p-[1px] bg-gradient-to-br from-violet-500 via-cyan-400 to-violet-600 opacity-60">
+                        class="absolute inset-0 rounded-3xl p-[1px] bg-gradient-to-br from-ctp-mauve via-ctp-sapphire to-ctp-lavender opacity-70">
                     </div>
-                    <div class="absolute inset-[1px] rounded-3xl bg-gradient-to-br from-dark-elevated to-dark-primary">
+                    <div class="absolute inset-[1px] rounded-3xl bg-gradient-to-br from-white to-ctp-base">
                     </div>
 
                     <!-- Glow Effect -->
-                    <div class="absolute -top-20 -right-20 w-40 h-40 bg-violet-500/20 rounded-full blur-3xl"></div>
-                    <div class="absolute -bottom-20 -left-20 w-40 h-40 bg-cyan-500/10 rounded-full blur-3xl"></div>
+                    <div class="absolute -top-20 -right-20 w-40 h-40 bg-ctp-mauve/15 rounded-full blur-3xl"></div>
+                    <div class="absolute -bottom-20 -left-20 w-40 h-40 bg-ctp-sapphire/10 rounded-full blur-3xl"></div>
 
                     <!-- Recommended Badge -->
                     <div class="absolute -top-1 -right-1 z-20">
                         <div class="relative">
                             <!-- Glow effect behind badge -->
                             <div
-                                class="absolute inset-0 bg-gradient-to-r from-amber-400 to-orange-500 rounded-lg blur-md opacity-60 animate-pulse">
+                                class="absolute inset-0 bg-gradient-to-r from-ctp-yellow to-ctp-peach rounded-lg blur-md opacity-40 animate-pulse">
                             </div>
                             <!-- Badge -->
                             <span
-                                class="relative px-4 py-2 rounded-lg bg-gradient-to-r from-amber-500 to-orange-500 text-white text-sm font-bold shadow-xl shadow-amber-500/40 flex items-center gap-1.5 border border-amber-400/30">
+                                class="relative px-4 py-2 rounded-lg bg-gradient-to-r from-ctp-peach to-ctp-maroon text-white text-sm font-bold shadow-lg shadow-ctp-peach/30 flex items-center gap-1.5">
                                 <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
                                     <path
                                         d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
@@ -1478,25 +1478,25 @@
 
                     <div class="relative z-10">
                         <div class="mb-6">
-                            <h3 class="text-2xl font-display font-semibold text-white mb-2">專業版</h3>
-                            <p class="text-gray-400 text-sm">解鎖全部功能，專業效率</p>
+                            <h3 class="text-2xl font-display font-semibold text-ctp-text mb-2">專業版</h3>
+                            <p class="text-ctp-subtext1 text-sm">解鎖全部功能，專業效率</p>
                         </div>
 
                         <!-- 限時特價：2027/01/01 (UTC+8) 起由下方 promo script 自動切回一般價格 -->
                         <div data-promo="sale">
-                            <span class="inline-block mb-2 px-2.5 py-0.5 rounded-full text-xs font-semibold text-amber-300 bg-amber-500/15 border border-amber-500/30">限時特價</span>
+                            <span class="inline-block mb-2 px-2.5 py-0.5 rounded-full text-xs font-semibold text-ctp-peach-ink bg-ctp-peach/10 border border-ctp-peach/30">限時特價</span>
                             <div class="mb-2 flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                                <span class="text-lg font-display font-semibold text-gray-600 line-through">NT$ 699</span>
-                                <span class="text-2xl font-display font-semibold text-gray-500 line-through">NT$ 399</span>
+                                <span class="text-lg font-display font-semibold text-ctp-overlay0 line-through">NT$ 699</span>
+                                <span class="text-2xl font-display font-semibold text-ctp-overlay1 line-through">NT$ 399</span>
                                 <span class="text-4xl font-display font-bold gradient-text">NT$ 199</span>
                             </div>
-                            <p class="text-amber-300/90 text-sm mb-2">優惠至 2026/12/31 止</p>
+                            <p class="text-ctp-peach-ink text-sm mb-2">優惠至 2026/12/31 止</p>
                         </div>
                         <div data-promo="regular" class="hidden mb-2 flex-wrap items-baseline gap-3">
-                            <span class="text-2xl font-display font-semibold text-gray-500 line-through">NT$ 699</span>
+                            <span class="text-2xl font-display font-semibold text-ctp-overlay1 line-through">NT$ 699</span>
                             <span class="text-4xl font-display font-bold gradient-text">NT$ 399</span>
                         </div>
-                        <p class="text-cyan-400 text-sm mb-8 flex items-center gap-2">
+                        <p class="text-ctp-sapphire-ink text-sm mb-8 flex items-center gap-2">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
@@ -1507,43 +1507,43 @@
 
                         <ul class="space-y-4 mb-8">
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-cyan-400 mt-0.5 flex-shrink-0" fill="none"
+                                <svg class="w-5 h-5 text-ctp-sapphire-ink mt-0.5 flex-shrink-0" fill="none"
                                     stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                         d="M5 13l4 4L19 7"></path>
                                 </svg>
-                                <span class="text-gray-200">完整高階模型<span class="text-violet-400 text-sm ml-1">(Large V2/V3、Breeze ASR 25/26、Cohere Transcribe 2.0 2B)</span></span>
+                                <span class="text-ctp-text">完整高階模型<span class="text-ctp-mauve text-sm ml-1">(Large V2/V3、Breeze ASR 25/26、Cohere Transcribe 2.0 2B)</span></span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-cyan-400 mt-0.5 flex-shrink-0" fill="none"
+                                <svg class="w-5 h-5 text-ctp-sapphire-ink mt-0.5 flex-shrink-0" fill="none"
                                     stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                         d="M5 13l4 4L19 7"></path>
                                 </svg>
-                                <span class="text-gray-200">無限排程任務</span>
+                                <span class="text-ctp-text">無限排程任務</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-cyan-400 mt-0.5 flex-shrink-0" fill="none"
+                                <svg class="w-5 h-5 text-ctp-sapphire-ink mt-0.5 flex-shrink-0" fill="none"
                                     stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                         d="M5 13l4 4L19 7"></path>
                                 </svg>
-                                <span class="text-gray-200">雙語字幕匯出<span
-                                        class="text-cyan-400 text-sm ml-1">(原文/譯文/雙語)</span></span>
+                                <span class="text-ctp-text">雙語字幕匯出<span
+                                        class="text-ctp-sapphire-ink text-sm ml-1">(原文/譯文/雙語)</span></span>
                             </li>
                         </ul>
 
                         <div class="relative group">
                             <button onclick="window.open('https://www.facebook.com/cashwugeek/', '_blank')"
-                                class="w-full btn-gradient py-4 rounded-xl font-semibold text-white opacity-90 transition-all duration-300">
+                                class="w-full btn-gradient py-4 rounded-xl font-semibold text-white transition-all duration-300">
                                 升級專業版
                             </button>
                             <!-- Hover Tooltip -->
                             <div
-                                class="absolute -top-12 left-1/2 -translate-x-1/2 px-4 py-2 bg-violet-600 text-white text-sm font-semibold rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap pointer-events-none">
+                                class="absolute -top-12 left-1/2 -translate-x-1/2 px-4 py-2 bg-ctp-mauve text-white text-sm font-semibold rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap pointer-events-none">
                                 請私訊粉絲專頁
                                 <div
-                                    class="absolute top-full left-1/2 -translate-x-1/2 border-8 border-transparent border-t-violet-600">
+                                    class="absolute top-full left-1/2 -translate-x-1/2 border-8 border-transparent border-t-ctp-mauve">
                                 </div>
                             </div>
                         </div>
@@ -1553,7 +1553,7 @@
 
             <!-- Pro Features Highlight -->
             <h3 class="text-2xl font-display font-semibold text-center mb-10 scroll-animate">
-                <span class="text-white">專業版</span>
+                <span class="text-ctp-text">專業版</span>
                 <span class="gradient-text">獨家功能</span>
             </h3>
 
@@ -1561,15 +1561,15 @@
                 <!-- Feature 1: High Quality Models -->
                 <div class="feature-card p-6 text-center scroll-animate" style="transition-delay: 0.1s;">
                     <div
-                        class="w-14 h-14 rounded-2xl bg-gradient-to-br from-violet-600/30 to-violet-800/30 flex items-center justify-center mx-auto mb-4 border border-violet-500/20">
-                        <svg class="w-7 h-7 text-violet-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        class="w-14 h-14 rounded-2xl bg-gradient-to-br from-ctp-mauve/15 to-ctp-mauve/5 flex items-center justify-center mx-auto mb-4 border border-ctp-mauve/20">
+                        <svg class="w-7 h-7 text-ctp-mauve" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z">
                             </path>
                         </svg>
                     </div>
-                    <h4 class="font-display font-semibold text-white mb-2">完整高階模型</h4>
-                    <p class="text-gray-400 text-sm leading-relaxed">
+                    <h4 class="font-display font-semibold text-ctp-text mb-2">完整高階模型</h4>
+                    <p class="text-ctp-subtext1 text-sm leading-relaxed">
                         Large V2／V3、Breeze ASR 25／26、Cohere Transcribe 2.0 2B 等完整高階模型，轉錄精準度更高
                     </p>
                 </div>
@@ -1577,15 +1577,15 @@
                 <!-- Feature 2: Unlimited Queue -->
                 <div class="feature-card p-6 text-center scroll-animate" style="transition-delay: 0.2s;">
                     <div
-                        class="w-14 h-14 rounded-2xl bg-gradient-to-br from-cyan-600/30 to-cyan-800/30 flex items-center justify-center mx-auto mb-4 border border-cyan-500/20">
-                        <svg class="w-7 h-7 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        class="w-14 h-14 rounded-2xl bg-gradient-to-br from-ctp-sapphire/15 to-ctp-sapphire/5 flex items-center justify-center mx-auto mb-4 border border-ctp-sapphire/20">
+                        <svg class="w-7 h-7 text-ctp-sapphire-ink" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10">
                             </path>
                         </svg>
                     </div>
-                    <h4 class="font-display font-semibold text-white mb-2">無限排程</h4>
-                    <p class="text-gray-400 text-sm leading-relaxed">
+                    <h4 class="font-display font-semibold text-ctp-text mb-2">無限排程</h4>
+                    <p class="text-ctp-subtext1 text-sm leading-relaxed">
                         轉錄與翻譯排程數量無上限，批次處理更高效
                     </p>
                 </div>
@@ -1593,15 +1593,15 @@
                 <!-- Feature 3: Bilingual Export -->
                 <div class="feature-card p-6 text-center scroll-animate" style="transition-delay: 0.4s;">
                     <div
-                        class="w-14 h-14 rounded-2xl bg-gradient-to-br from-violet-600/30 to-cyan-600/30 flex items-center justify-center mx-auto mb-4 border border-violet-500/20">
-                        <svg class="w-7 h-7 text-violet-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        class="w-14 h-14 rounded-2xl bg-gradient-to-br from-ctp-mauve/15 to-ctp-sapphire/10 flex items-center justify-center mx-auto mb-4 border border-ctp-mauve/20">
+                        <svg class="w-7 h-7 text-ctp-mauve" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
                             </path>
                         </svg>
                     </div>
-                    <h4 class="font-display font-semibold text-white mb-2">雙語字幕匯出</h4>
-                    <p class="text-gray-400 text-sm leading-relaxed">
+                    <h4 class="font-display font-semibold text-ctp-text mb-2">雙語字幕匯出</h4>
+                    <p class="text-ctp-subtext1 text-sm leading-relaxed">
                         匯出原文、譯文、雙語三種 SRT 字幕格式
                     </p>
                 </div>
@@ -1622,33 +1622,33 @@
                                 <col class="w-[36%]">
                             </colgroup>
                             <thead>
-                                <tr class="border-b border-dark-border">
-                                    <th class="text-left py-5 px-6 font-display font-semibold text-gray-300">功能</th>
+                                <tr class="border-b border-ctp-surface0">
+                                    <th class="text-left py-5 px-6 font-display font-semibold text-ctp-text">功能</th>
                                     <th
-                                        class="text-center py-5 px-6 font-display font-semibold text-violet-400 whitespace-nowrap">
+                                        class="text-center py-5 px-6 font-display font-semibold text-ctp-mauve whitespace-nowrap">
                                         免費版</th>
                                     <th
-                                        class="text-center py-5 px-6 font-display font-semibold text-cyan-400 whitespace-nowrap">
+                                        class="text-center py-5 px-6 font-display font-semibold text-ctp-sapphire-ink whitespace-nowrap">
                                         專業版</th>
                                 </tr>
                             </thead>
-                            <tbody class="divide-y divide-dark-border/50">
-                                <tr class="hover:bg-dark-surface/30 transition-colors">
-                                    <td class="py-4 px-6 text-gray-300">轉錄模型</td>
-                                    <td class="py-4 px-6 text-center text-gray-400">Large V3 Turbo、TEA-ASR、Cohere nano 等</td>
-                                    <td class="py-4 px-6 text-center text-white font-medium">全部模型</td>
+                            <tbody class="divide-y divide-ctp-surface0">
+                                <tr class="hover:bg-ctp-mantle/60 transition-colors">
+                                    <td class="py-4 px-6 text-ctp-text">轉錄模型</td>
+                                    <td class="py-4 px-6 text-center text-ctp-subtext1">Large V3 Turbo、TEA-ASR、Cohere nano 等</td>
+                                    <td class="py-4 px-6 text-center text-ctp-text font-medium">全部模型</td>
                                 </tr>
-                                <tr class="hover:bg-dark-surface/30 transition-colors">
-                                    <td class="py-4 px-6 text-gray-300">排程數量</td>
-                                    <td class="py-4 px-6 text-center text-gray-400">3 個</td>
-                                    <td class="py-4 px-6 text-center text-white font-medium">無限制</td>
+                                <tr class="hover:bg-ctp-mantle/60 transition-colors">
+                                    <td class="py-4 px-6 text-ctp-text">排程數量</td>
+                                    <td class="py-4 px-6 text-center text-ctp-subtext1">3 個</td>
+                                    <td class="py-4 px-6 text-center text-ctp-text font-medium">無限制</td>
                                 </tr>
-                                <tr class="hover:bg-dark-surface/30 transition-colors">
-                                    <td class="py-4 px-6 text-gray-300">GPU 加速</td>
+                                <tr class="hover:bg-ctp-mantle/60 transition-colors">
+                                    <td class="py-4 px-6 text-ctp-text">GPU 加速</td>
                                     <td class="py-4 px-6 text-center">
                                         <span
-                                            class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-violet-500/20">
-                                            <svg class="w-4 h-4 text-violet-400" fill="none" stroke="currentColor"
+                                            class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-ctp-mauve/10">
+                                            <svg class="w-4 h-4 text-ctp-mauve" fill="none" stroke="currentColor"
                                                 viewBox="0 0 24 24">
                                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                                     d="M5 13l4 4L19 7"></path>
@@ -1657,8 +1657,8 @@
                                     </td>
                                     <td class="py-4 px-6 text-center">
                                         <span
-                                            class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-cyan-500/20">
-                                            <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor"
+                                            class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-ctp-sapphire/10">
+                                            <svg class="w-4 h-4 text-ctp-sapphire-ink" fill="none" stroke="currentColor"
                                                 viewBox="0 0 24 24">
                                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                                     d="M5 13l4 4L19 7"></path>
@@ -1666,12 +1666,12 @@
                                         </span>
                                     </td>
                                 </tr>
-                                <tr class="hover:bg-dark-surface/30 transition-colors">
-                                    <td class="py-4 px-6 text-gray-300">雙語字幕匯出</td>
+                                <tr class="hover:bg-ctp-mantle/60 transition-colors">
+                                    <td class="py-4 px-6 text-ctp-text">雙語字幕匯出</td>
                                     <td class="py-4 px-6 text-center">
                                         <span
-                                            class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-gray-700/50">
-                                            <svg class="w-4 h-4 text-gray-500" fill="none" stroke="currentColor"
+                                            class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-ctp-surface0">
+                                            <svg class="w-4 h-4 text-ctp-subtext0" fill="none" stroke="currentColor"
                                                 viewBox="0 0 24 24">
                                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                                     d="M6 18L18 6M6 6l12 12"></path>
@@ -1680,8 +1680,8 @@
                                     </td>
                                     <td class="py-4 px-6 text-center">
                                         <span
-                                            class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-cyan-500/20">
-                                            <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor"
+                                            class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-ctp-sapphire/10">
+                                            <svg class="w-4 h-4 text-ctp-sapphire-ink" fill="none" stroke="currentColor"
                                                 viewBox="0 0 24 24">
                                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                                     d="M5 13l4 4L19 7"></path>
@@ -1689,16 +1689,16 @@
                                         </span>
                                     </td>
                                 </tr>
-                                <tr class="hover:bg-dark-surface/30 transition-colors">
-                                    <td class="py-4 px-6 text-gray-300">設備授權</td>
-                                    <td class="py-4 px-6 text-center text-gray-400">不限</td>
-                                    <td class="py-4 px-6 text-center text-white font-medium">3 台</td>
+                                <tr class="hover:bg-ctp-mantle/60 transition-colors">
+                                    <td class="py-4 px-6 text-ctp-text">設備授權</td>
+                                    <td class="py-4 px-6 text-center text-ctp-subtext1">不限</td>
+                                    <td class="py-4 px-6 text-center text-ctp-text font-medium">3 台</td>
                                 </tr>
                             </tbody>
                         </table>
                     </div>
                 </div>
-                <p class="text-gray-500 text-xs text-center mt-4 leading-relaxed">
+                <p class="text-ctp-subtext0 text-xs text-center mt-4 leading-relaxed">
                     免費版的 GPU 加速、Large V3 Turbo 與 TEA-ASR 自 macOS 1.1.7 起提供；Windows 版維持 1.1.0 的方案內容。
                 </p>
             </div>
@@ -1706,27 +1706,27 @@
     </section>
 
     <!-- Footer -->
-    <footer class="py-8 border-t border-dark-border relative">
+    <footer class="py-8 border-t border-ctp-surface0 relative">
         <div class="container mx-auto px-6">
             <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
-                <p class="text-gray-600 text-sm font-mono">
+                <p class="text-ctp-subtext0 text-sm font-mono">
                     © 2025 Whispify
                 </p>
                 <div class="flex items-center gap-5">
                     <a href="https://www.threads.com/@cashwugeek" target="_blank" rel="noopener noreferrer"
-                        class="text-gray-500 hover:text-violet-400 transition-colors" aria-label="Threads">
+                        class="text-ctp-subtext0 hover:text-ctp-mauve transition-colors" aria-label="Threads">
                         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.96-.065-1.182.408-2.256 1.332-3.023.874-.726 2.132-1.142 3.54-1.17 1.04-.02 1.99.12 2.919.332-.03-.565-.16-1.07-.378-1.467-.39-.708-1.074-1.074-2.036-1.09-.818.007-1.54.245-2.076.69-.556.46-.849 1.004-.918 1.362l-2.014-.398c.158-.82.64-1.708 1.46-2.388.89-.74 2.067-1.15 3.505-1.179 1.593.028 2.843.594 3.715 1.681.755.945 1.105 2.177 1.04 3.665l.013.14c1.16.577 2.065 1.395 2.633 2.397.746 1.316.96 2.86.601 4.34-.428 1.758-1.51 3.266-3.136 4.366-1.532 1.037-3.489 1.596-5.66 1.615zm.87-6.682c1.04-.057 1.828-.4 2.343-1.02.478-.576.818-1.456.939-2.57-.73-.184-1.484-.284-2.253-.268-.984.02-1.798.266-2.353.712-.507.408-.764.933-.723 1.478.037.5.327.944.817 1.252.52.327 1.182.463 1.863.424l-.632-.008z" />
                         </svg>
                     </a>
                     <a href="https://x.com/cashwugeek" target="_blank" rel="noopener noreferrer"
-                        class="text-gray-500 hover:text-cyan-400 transition-colors" aria-label="X">
+                        class="text-ctp-subtext0 hover:text-ctp-sapphire transition-colors" aria-label="X">
                         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
                         </svg>
                     </a>
                     <a href="https://www.facebook.com/cashwugeek/" target="_blank" rel="noopener noreferrer"
-                        class="text-gray-500 hover:text-blue-400 transition-colors" aria-label="Facebook">
+                        class="text-ctp-subtext0 hover:text-ctp-blue transition-colors" aria-label="Facebook">
                         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
                         </svg>
@@ -1739,47 +1739,46 @@
     <!-- Announcement Modal -->
     <div id="announcement-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4"
         role="dialog" aria-modal="true" aria-labelledby="announcement-title">
-        <div class="absolute inset-0 bg-black/70 backdrop-blur-sm" data-announcement-close></div>
-        <div class="relative w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-2xl border border-violet-500/30 p-6 md:p-8 shadow-2xl shadow-violet-900/40"
-            style="background: linear-gradient(160deg, #1a1025 0%, #110b1a 100%);">
-            <button type="button" class="absolute top-4 right-4 text-gray-500 hover:text-white transition-colors"
+        <div class="absolute inset-0 bg-ctp-text/40 backdrop-blur-sm" data-announcement-close></div>
+        <div class="relative w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-2xl border border-ctp-surface0 bg-ctp-base p-6 md:p-8 shadow-2xl shadow-ctp-mauve/20">
+            <button type="button" class="absolute top-4 right-4 text-ctp-overlay1 hover:text-ctp-text transition-colors"
                 aria-label="關閉" data-announcement-close>
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
                 </svg>
             </button>
 
-            <h2 id="announcement-title" class="text-2xl font-display font-semibold text-white mb-6">Whispify 公告</h2>
+            <h2 id="announcement-title" class="text-2xl font-display font-semibold text-ctp-text mb-6">Whispify 公告</h2>
 
             <div class="space-y-4">
-                <div data-promo="sale" class="rounded-xl border border-amber-500/30 bg-amber-500/10 p-4">
-                    <p class="text-amber-300 font-semibold mb-1">專業版限時特價 NT$ 199</p>
-                    <p class="text-gray-300 text-sm leading-relaxed">
-                        專業版從 <span class="line-through text-gray-500">NT$ 399</span> 降到 NT$ 199，優惠至 2026/12/31 止。
+                <div data-promo="sale" class="rounded-xl border border-ctp-peach/30 bg-ctp-peach/10 p-4">
+                    <p class="text-ctp-peach-ink font-semibold mb-1">專業版限時特價 NT$ 199</p>
+                    <p class="text-ctp-subtext1 text-sm leading-relaxed">
+                        專業版從 <span class="line-through text-ctp-overlay1">NT$ 399</span> 降到 NT$ 199，優惠至 2026/12/31 止。
                     </p>
                 </div>
 
-                <div class="rounded-xl border border-violet-500/30 bg-violet-500/10 p-4">
-                    <p class="text-violet-300 font-semibold mb-1">Large V3 Turbo、TEA-ASR 與 GPU 加速永久免費</p>
-                    <p class="text-gray-300 text-sm leading-relaxed">
+                <div class="rounded-xl border border-ctp-mauve/25 bg-ctp-mauve/10 p-4">
+                    <p class="text-ctp-mauve font-semibold mb-1">Large V3 Turbo、TEA-ASR 與 GPU 加速永久免費</p>
+                    <p class="text-ctp-subtext1 text-sm leading-relaxed">
                         自 macOS 1.1.7 起，免費版也能使用 Large V3 Turbo、TEA-ASR 1.1（臺灣繁中）兩個模型與 GPU 加速，之後都不會再收費。
                     </p>
                 </div>
 
-                <div class="rounded-xl border border-dark-border bg-white/5 p-4">
+                <div class="rounded-xl border border-ctp-surface0 bg-white/70 p-4">
                     <div data-promo="sale">
-                        <p class="text-white font-semibold mb-1">Windows 版將停止更新</p>
-                        <p class="text-gray-300 text-sm leading-relaxed">
+                        <p class="text-ctp-text font-semibold mb-1">Windows 版將停止更新</p>
+                        <p class="text-ctp-subtext1 text-sm leading-relaxed">
                             自 2027/01/01 起，Windows 版不再提供更新，網站上的下載連結也會移除。已經購買的使用者可以繼續使用手上的版本，授權不受影響。
                         </p>
                     </div>
                     <div data-promo="regular" class="hidden">
-                        <p class="text-white font-semibold mb-1">Windows 版已停止更新</p>
-                        <p class="text-gray-300 text-sm leading-relaxed">
+                        <p class="text-ctp-text font-semibold mb-1">Windows 版已停止更新</p>
+                        <p class="text-ctp-subtext1 text-sm leading-relaxed">
                             自 2027/01/01 起，Windows 版不再提供更新，網站上的下載連結也已移除。已經購買的使用者可以繼續使用手上的版本，授權不受影響。
                         </p>
                     </div>
-                    <p class="text-gray-400 text-sm leading-relaxed mt-2">
+                    <p class="text-ctp-subtext0 text-sm leading-relaxed mt-2">
                         一個人同時維護兩個平台，已經沒有足夠的心力把 Windows 版顧好，考慮很久之後才做了這個決定。謝謝每一位支持 Whispify 的你。
                     </p>
                 </div>
@@ -1787,11 +1786,11 @@
 
             <div class="mt-6 flex flex-col-reverse sm:flex-row gap-3 sm:justify-end">
                 <button type="button" data-announcement-close
-                    class="px-5 py-2.5 rounded-xl text-sm text-gray-300 border border-dark-border hover:bg-white/5 transition-colors">
+                    class="px-5 py-2.5 rounded-xl text-sm text-ctp-subtext1 border border-ctp-surface1 hover:bg-ctp-mantle transition-colors">
                     知道了
                 </button>
                 <a href="#pricing" data-announcement-close
-                    class="px-5 py-2.5 rounded-xl text-sm font-semibold text-white text-center bg-gradient-to-r from-violet-600 to-cyan-500 hover:opacity-90 transition-opacity">
+                    class="px-5 py-2.5 rounded-xl text-sm font-semibold text-white text-center bg-gradient-to-r from-ctp-mauve to-ctp-blue hover:opacity-90 transition-opacity">
                     查看方案
                 </a>
             </div>
@@ -2011,9 +2010,9 @@
             const currentScrollY = window.scrollY;
 
             if (currentScrollY > 50) {
-                header.style.background = 'linear-gradient(135deg, rgba(26, 16, 37, 0.95) 0%, rgba(17, 11, 26, 0.98) 100%)';
+                header.style.background = 'rgb(239 241 245 / 0.85)';
                 header.style.backdropFilter = 'blur(20px)';
-                header.style.borderBottom = '1px solid rgba(124, 58, 237, 0.15)';
+                header.style.borderBottom = '1px solid rgb(204 208 218)';
             } else {
                 header.style.background = 'transparent';
                 header.style.backdropFilter = 'none';

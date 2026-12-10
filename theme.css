@@ -1,38 +1,55 @@
-/* Shared styles for all pages */
+/* Shared styles for all pages — Catppuccin Latte */
+
+:root {
+    /* RGB triples for rgb(var(--ctp-x) / alpha) */
+    --ctp-mauve: 136 57 239;
+    --ctp-lavender: 114 135 253;
+    --ctp-sapphire: 32 159 181;
+    --ctp-blue: 30 102 245;
+    --ctp-peach: 254 100 11;
+    --ctp-pink: 234 118 203;
+    --ctp-text: 76 79 105;
+    --ctp-overlay0: 156 160 176;
+    --ctp-surface0: 204 208 218;
+    --ctp-surface1: 188 192 204;
+    --ctp-base: 239 241 245;
+    --ctp-mantle: 230 233 239;
+    --ctp-crust: 220 224 232;
+}
 
 html {
     scroll-behavior: smooth;
-    color-scheme: dark;
+    color-scheme: light;
 }
 
 html,
 body {
     scrollbar-width: thin;
-    scrollbar-color: rgba(124, 58, 237, 0.5) rgba(10, 6, 18, 0.8);
+    scrollbar-color: rgb(var(--ctp-surface1)) rgb(var(--ctp-mantle));
 }
 
 ::-webkit-scrollbar {
     width: 10px;
     height: 10px;
-    background: rgba(10, 6, 18, 0.8);
+    background: rgb(var(--ctp-mantle));
 }
 
 ::-webkit-scrollbar-track {
-    background: rgba(10, 6, 18, 0.8);
+    background: rgb(var(--ctp-mantle));
 }
 
 ::-webkit-scrollbar-thumb {
-    background: linear-gradient(180deg, rgba(124, 58, 237, 0.6) 0%, rgba(139, 92, 246, 0.6) 100%);
+    background: rgb(var(--ctp-surface1));
     border-radius: 5px;
-    border: 2px solid rgba(10, 6, 18, 0.8);
+    border: 2px solid rgb(var(--ctp-mantle));
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: linear-gradient(180deg, rgba(124, 58, 237, 0.8) 0%, rgba(139, 92, 246, 0.8) 100%);
+    background: rgb(var(--ctp-mauve) / 0.6);
 }
 
 ::-webkit-scrollbar-corner {
-    background: rgba(10, 6, 18, 0.8);
+    background: rgb(var(--ctp-mantle));
 }
 
 body {
@@ -41,14 +58,14 @@ body {
 
 .mesh-gradient {
     background:
-        radial-gradient(ellipse 80% 60% at 10% 20%, rgba(124, 58, 237, 0.12) 0%, transparent 50%),
-        radial-gradient(ellipse 60% 80% at 90% 80%, rgba(6, 182, 212, 0.08) 0%, transparent 50%),
-        radial-gradient(ellipse 100% 50% at 50% 0%, rgba(167, 139, 250, 0.06) 0%, transparent 40%),
-        linear-gradient(180deg, #050208 0%, #0A0612 50%, #110B1A 100%);
+        radial-gradient(ellipse 80% 60% at 10% 20%, rgb(var(--ctp-mauve) / 0.08) 0%, transparent 50%),
+        radial-gradient(ellipse 60% 80% at 90% 80%, rgb(var(--ctp-sapphire) / 0.07) 0%, transparent 50%),
+        radial-gradient(ellipse 100% 50% at 50% 0%, rgb(var(--ctp-lavender) / 0.08) 0%, transparent 40%),
+        linear-gradient(180deg, rgb(var(--ctp-base)) 0%, rgb(var(--ctp-base)) 60%, rgb(var(--ctp-mantle)) 100%);
 }
 
 .gradient-text {
-    background: linear-gradient(135deg, #7C3AED 0%, #A78BFA 50%, #06B6D4 100%);
+    background: linear-gradient(135deg, #8839ef 0%, #7287fd 50%, #209fb5 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
